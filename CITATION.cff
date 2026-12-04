@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Comparing four machine-learning classifiers for tumour-type prediction from RNA sequencing: leakage-controlled evaluation in TCGA and external validation in CPTAC"
+abstract: "Code to rebuild a six-project TCGA development cohort and a CPTAC external cohort from Genomic Data Commons STAR-Counts files, and to reproduce the nested cross-validation, external evaluation, sensitivity analyses, SHAP stability analysis, figures and tables of the accompanying manuscript."
+type: software
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/garrickbabel237/tcga-cptac-tumour-type"
+keywords:
+  - tumour-type classification
+  - RNA-seq
+  - TCGA
+  - CPTAC
+  - nested cross-validation
+  - external validation
+authors:
+  - family-names: "Dassi Dompie"
+    given-names: "Garrick Babel"
+    affiliation: "National Higher Polytechnic School of Douala (ENSPD), University of Douala, Cameroon"
+  - family-names: "Njionou Sadjang"
+    given-names: "P."
+    affiliation: "National Higher Polytechnic School of Douala (ENSPD), University of Douala, Cameroon"
+  - family-names: "Noulapeu"
+    given-names: "Armielle"
+    affiliation: "National Higher Polytechnic School of Douala (ENSPD), University of Douala, Cameroon"
