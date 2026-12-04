@@ -1,0 +1,186 @@
+[
+ {
+  "config": "main",
+  "label": "Reference: log2 TPM, top-5,000 genes, scaled",
+  "model": "lr",
+  "errors": 64,
+  "balanced_accuracy": 0.9772153383307103,
+  "log_loss": 0.06123242441726947
+ },
+ {
+  "config": "main",
+  "label": "Reference: log2 TPM, top-5,000 genes, scaled",
+  "model": "svm",
+  "errors": 60,
+  "balanced_accuracy": 0.9783468329148347,
+  "log_loss": 0.05635256201526658
+ },
+ {
+  "config": "main",
+  "label": "Reference: log2 TPM, top-5,000 genes, scaled",
+  "model": "xgb",
+  "errors": 62,
+  "balanced_accuracy": 0.9783600355069441,
+  "log_loss": 0.055671477259750905
+ },
+ {
+  "config": "main",
+  "label": "Reference: log2 TPM, top-5,000 genes, scaled",
+  "model": "mlp",
+  "errors": 72,
+  "balanced_accuracy": 0.9746319837557674,
+  "log_loss": 0.08677163437913434
+ },
+ {
+  "config": "no_sexgenes",
+  "label": "chrY genes and XIST removed",
+  "model": "lr",
+  "errors": 64,
+  "balanced_accuracy": 0.9772159630839328,
+  "log_loss": 0.0615117837939613
+ },
+ {
+  "config": "no_sexgenes",
+  "label": "chrY genes and XIST removed",
+  "model": "svm",
+  "errors": 59,
+  "balanced_accuracy": 0.978669205577633,
+  "log_loss": 0.05632697474244649
+ },
+ {
+  "config": "no_sexgenes",
+  "label": "chrY genes and XIST removed",
+  "model": "xgb",
+  "errors": 58,
+  "balanced_accuracy": 0.9800270405008656,
+  "log_loss": 0.0543209239312543
+ },
+ {
+  "config": "no_sexgenes",
+  "label": "chrY genes and XIST removed",
+  "model": "mlp",
+  "errors": 76,
+  "balanced_accuracy": 0.9725200359687336,
+  "log_loss": 0.08928614523893812
+ },
+ {
+  "config": "no_scaling",
+  "label": "No standardisation",
+  "model": "lr",
+  "errors": 70,
+  "balanced_accuracy": 0.9744973275433519,
+  "log_loss": 0.06129374964876388
+ },
+ {
+  "config": "no_scaling",
+  "label": "No standardisation",
+  "model": "mlp",
+  "errors": 76,
+  "balanced_accuracy": 0.9728110304970933,
+  "log_loss": 0.07329540192651891
+ },
+ {
+  "config": "raw_tpm",
+  "label": "Untransformed TPM",
+  "model": "lr",
+  "errors": 73,
+  "balanced_accuracy": 0.9758838882681538,
+  "log_loss": 0.07333223377933497
+ },
+ {
+  "config": "raw_tpm",
+  "label": "Untransformed TPM",
+  "model": "mlp",
+  "errors": 68,
+  "balanced_accuracy": 0.9771747614222286,
+  "log_loss": 0.08774586466324362
+ },
+ {
+  "config": "raw_noscale",
+  "label": "Untransformed TPM, no standardisation",
+  "model": "lr",
+  "errors": 110,
+  "balanced_accuracy": 0.9644957653672842,
+  "log_loss": 0.29351602762645906
+ },
+ {
+  "config": "raw_noscale",
+  "label": "Untransformed TPM, no standardisation",
+  "model": "svm",
+  "errors": 101,
+  "balanced_accuracy": 0.9680675580461431,
+  "log_loss": 0.10239497257326625
+ },
+ {
+  "config": "raw_noscale",
+  "label": "Untransformed TPM, no standardisation",
+  "model": "mlp",
+  "errors": 93,
+  "balanced_accuracy": 0.9685004414651348,
+  "log_loss": 0.48326995895864816
+ },
+ {
+  "config": "k100",
+  "label": "Top-100 genes",
+  "model": "lr",
+  "errors": 95,
+  "balanced_accuracy": 0.9625189207860396,
+  "log_loss": 0.08394763174823627
+ },
+ {
+  "config": "k100",
+  "label": "Top-100 genes",
+  "model": "svm",
+  "errors": 88,
+  "balanced_accuracy": 0.9658824342746222,
+  "log_loss": 0.08050605290297118
+ },
+ {
+  "config": "k100",
+  "label": "Top-100 genes",
+  "model": "xgb",
+  "errors": 82,
+  "balanced_accuracy": 0.9715616301236459,
+  "log_loss": 0.06857511141248643
+ },
+ {
+  "config": "k100",
+  "label": "Top-100 genes",
+  "model": "mlp",
+  "errors": 100,
+  "balanced_accuracy": 0.9637489624560563,
+  "log_loss": 0.08365466990325987
+ },
+ {
+  "config": "k20",
+  "label": "Top-20 genes",
+  "model": "lr",
+  "errors": 168,
+  "balanced_accuracy": 0.9263954850649266,
+  "log_loss": 0.13531952748458162
+ },
+ {
+  "config": "k20",
+  "label": "Top-20 genes",
+  "model": "svm",
+  "errors": 147,
+  "balanced_accuracy": 0.9385788995627987,
+  "log_loss": 0.12977916857190142
+ },
+ {
+  "config": "k20",
+  "label": "Top-20 genes",
+  "model": "xgb",
+  "errors": 119,
+  "balanced_accuracy": 0.9509086911008948,
+  "log_loss": 0.10444850880590928
+ },
+ {
+  "config": "k20",
+  "label": "Top-20 genes",
+  "model": "mlp",
+  "errors": 174,
+  "balanced_accuracy": 0.9245312260357412,
+  "log_loss": 0.14328732648743453
+ }
+]

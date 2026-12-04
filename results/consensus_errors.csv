@@ -1,0 +1,59 @@
+participant,sample,true,pred,n_models_wrong,diagnosis,sex
+TCGA-06-0129,TCGA-06-0129-01A,GBM,LGG,4,Glioblastoma,male
+TCGA-06-5859,TCGA-06-5859-01A,GBM,GBM,3,Glioblastoma,male
+TCGA-15-1444,TCGA-15-1444-01A,GBM,LGG,4,Glioblastoma,male
+TCGA-19-5960,TCGA-19-5960-01A,GBM,LGG,4,Glioblastoma,male
+TCGA-21-5787,TCGA-21-5787-01A,LUSC,LUAD,3,Not Reported,male
+TCGA-22-1005,TCGA-22-1005-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-22-1017,TCGA-22-1017-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-22-4594,TCGA-22-4594-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-22-4596,TCGA-22-4596-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-26-1442,TCGA-26-1442-01A,GBM,LGG,4,Glioblastoma,male
+TCGA-28-2510,TCGA-28-2510-01A,GBM,LGG,4,Not reported,female
+TCGA-28-5207,TCGA-28-5207-01A,GBM,LGG,3,Glioblastoma,male
+TCGA-28-5218,TCGA-28-5218-01A,GBM,GBM,3,Glioblastoma,male
+TCGA-32-1970,TCGA-32-1970-01A,GBM,LGG,4,Glioblastoma,male
+TCGA-33-6737,TCGA-33-6737-01A,LUSC,LUAD,4,Hairy cell leukemia,male
+TCGA-35-5375,TCGA-35-5375-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",male
+TCGA-37-4129,TCGA-37-4129-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-38-4630,TCGA-38-4630-01A,LUAD,LUSC,4,Not Reported,female
+TCGA-39-5011,TCGA-39-5011-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-39-5034,TCGA-39-5034-01A,LUSC,LUAD,4,Not Reported,female
+TCGA-43-2576,TCGA-43-2576-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-43-2581,TCGA-43-2581-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-43-5668,TCGA-43-5668-01A,LUSC,LUAD,4,Not Reported,male
+TCGA-44-5643,TCGA-44-5643-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",male
+TCGA-44-7660,TCGA-44-7660-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",male
+TCGA-50-5931,TCGA-50-5931-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-50-6590,TCGA-50-6590-01A,LUAD,LUSC,3,"Adenocarcinoma, NOS",female
+TCGA-52-7812,TCGA-52-7812-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-53-7624,TCGA-53-7624-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-55-7570,TCGA-55-7570-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",male
+TCGA-55-7724,TCGA-55-7724-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-55-7726,TCGA-55-7726-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-55-8204,TCGA-55-8204-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-55-8614,TCGA-55-8614-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",male
+TCGA-56-8623,TCGA-56-8623-01A,LUSC,LUAD,4,Not Reported,male
+TCGA-60-2714,TCGA-60-2714-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-63-6202,TCGA-63-6202-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-63-A5MN,TCGA-63-A5MN-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-66-2754,TCGA-66-2754-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-66-2756,TCGA-66-2756-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-75-6214,TCGA-75-6214-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-77-8007,TCGA-77-8007-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-78-8648,TCGA-78-8648-01A,LUAD,LUSC,3,"Adenocarcinoma, NOS",female
+TCGA-85-8584,TCGA-85-8584-01A,LUSC,LUAD,4,Papillary squamous cell carcinoma,male
+TCGA-85-A510,TCGA-85-A510-01A,LUSC,LUAD,3,"Squamous cell carcinoma, NOS",female
+TCGA-85-A513,TCGA-85-A513-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-91-8499,TCGA-91-8499-01A,LUAD,LUSC,4,"Adenocarcinoma, NOS",female
+TCGA-AC-A2QH,TCGA-AC-A2QH-01A,BRCA,GBM,4,"Metaplastic carcinoma, NOS",female
+TCGA-AR-A5QQ,TCGA-AR-A5QQ-01A,BRCA,LUSC,3,"Metaplastic carcinoma, NOS",female
+TCGA-E1-A7YD,TCGA-E1-A7YD-01A,LGG,GBM,3,"Astrocytoma, anaplastic",male
+TCGA-E1-A7YL,TCGA-E1-A7YL-01A,LGG,GBM,4,Not Reported,male
+TCGA-E9-A5FL,TCGA-E9-A5FL-01A,BRCA,LUSC,3,"Metaplastic carcinoma, NOS",female
+TCGA-HT-7882,TCGA-HT-7882-01A,LGG,GBM,4,"Oligodendroglioma, anaplastic",male
+TCGA-HT-8011,TCGA-HT-8011-01A,LGG,GBM,3,"Astrocytoma, anaplastic",male
+TCGA-HT-A61C,TCGA-HT-A61C-01A,LGG,GBM,3,"Oligodendroglioma, anaplastic",male
+TCGA-NC-A5HJ,TCGA-NC-A5HJ-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",male
+TCGA-O2-A52Q,TCGA-O2-A52Q-01A,LUSC,LUAD,4,"Squamous cell carcinoma, NOS",female
+TCGA-P5-A5F6,TCGA-P5-A5F6-01A,LGG,GBM,4,"Oligodendroglioma, NOS",male

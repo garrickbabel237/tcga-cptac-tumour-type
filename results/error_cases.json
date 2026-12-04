@@ -1,0 +1,54 @@
+{
+ "n": 58,
+ "lung": 40,
+ "luad_as_lusc": 15,
+ "lusc_as_luad": 25,
+ "glio": 13,
+ "gbm_as_lgg": 7,
+ "lgg_as_gbm": 6,
+ "lgg_as_gbm_dx": {
+  "Astrocytoma, anaplastic": 2,
+  "Oligodendroglioma, anaplastic": 2,
+  "Not Reported": 1,
+  "Oligodendroglioma, NOS": 1
+ },
+ "cross_organ": [
+  {
+   "participant": "TCGA-AC-A2QH",
+   "sample": "TCGA-AC-A2QH-01A",
+   "true": "BRCA",
+   "pred": "GBM",
+   "n_models_wrong": 4,
+   "diagnosis": "Metaplastic carcinoma, NOS",
+   "sex": "female"
+  },
+  {
+   "participant": "TCGA-AR-A5QQ",
+   "sample": "TCGA-AR-A5QQ-01A",
+   "true": "BRCA",
+   "pred": "LUSC",
+   "n_models_wrong": 3,
+   "diagnosis": "Metaplastic carcinoma, NOS",
+   "sex": "female"
+  },
+  {
+   "participant": "TCGA-E9-A5FL",
+   "sample": "TCGA-E9-A5FL-01A",
+   "true": "BRCA",
+   "pred": "LUSC",
+   "n_models_wrong": 3,
+   "diagnosis": "Metaplastic carcinoma, NOS",
+   "sex": "female"
+  }
+ ],
+ "lusc_as_luad_dx": {
+  "Squamous cell carcinoma, NOS": 19,
+  "Not Reported": 4,
+  "Hairy cell leukemia": 1,
+  "Papillary squamous cell carcinoma": 1
+ },
+ "luad_as_lusc_dx": {
+  "Adenocarcinoma, NOS": 14,
+  "Not Reported": 1
+ }
+}

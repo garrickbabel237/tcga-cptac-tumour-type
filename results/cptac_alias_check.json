@@ -1,0 +1,1 @@
+{"n_cases": 2208, "n_tcga": 0, "source": "GDC /cases API, full records of all CPTAC cases (project, demographic, diagnoses, samples, portions, analytes, aliquots, annotations), searched for the string TCGA; run by the authors on 2026-12-04"}

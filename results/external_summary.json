@@ -1,0 +1,1285 @@
+{
+ "n_in_scope": 662,
+ "present_classes": [
+  "BRCA",
+  "GBM",
+  "LUAD",
+  "LUSC"
+ ],
+ "n_out_of_scope": 1292,
+ "models": {
+  "lr": {
+   "best": {
+    "clf__C": "0.01"
+   },
+   "accuracy": 0.9712990936555891,
+   "accuracy_cp95": [
+    0.955541715848322,
+    0.9826336154173972
+   ],
+   "errors": 19,
+   "balanced_accuracy": 0.9681979352623868,
+   "balanced_accuracy_boot95": [
+    0.9518166177728572,
+    0.9823646068026175
+   ],
+   "organ_accuracy": 0.9969788519637462,
+   "organ_errors": 2,
+   "log_loss": 0.07434286986431765,
+   "brier": 0.04062473586599951,
+   "ece": 0.010334896492093782,
+   "recall": {
+    "BRCA": 0.9848484848484849,
+    "GBM": 0.9740932642487047,
+    "LUAD": 0.9780701754385965,
+    "LUSC": 0.9357798165137615
+   },
+   "confusion": [
+    [
+     130,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     188,
+     5,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     223,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     7,
+     102,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "share_above_099": 0.7598187311178247,
+   "errors_above_099": 0,
+   "oos_max_prob_median": 0.9209040105342865,
+   "oos_share_above_09": 0.5743034055727554,
+   "inscope_correct_share_above_09": 0.9517884914463453,
+   "oos_auroc_maxprob": 0.8931742398024561,
+   "oos_assigned": {
+    "BRCA": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 1,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 6,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 2,
+     "Skin": 101,
+     "Stomach": 0,
+     "Tonsil": 0,
+     "Uterus, NOS": 4
+    },
+    "GBM": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 4,
+     "Larynx": 1,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 0,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 56,
+     "Stomach": 3,
+     "Tonsil": 0,
+     "Uterus, NOS": 4
+    },
+    "LUAD": {
+     "Base of tongue": 0,
+     "Colon": 105,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 256,
+     "Larynx": 1,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 21,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 65,
+     "Pancreas": 159,
+     "Rectum": 1,
+     "Retroperitoneum and peritoneum": 7,
+     "Skin": 0,
+     "Stomach": 146,
+     "Tonsil": 0,
+     "Uterus, NOS": 229
+    },
+    "LUSC": {
+     "Base of tongue": 1,
+     "Colon": 0,
+     "Floor of mouth": 18,
+     "Gum": 3,
+     "Kidney": 0,
+     "Larynx": 47,
+     "Lip": 4,
+     "Oropharynx": 4,
+     "Other and ill-defined sites": 2,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 5,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 2,
+     "Other and unspecified parts of tongue": 21,
+     "Ovary": 0,
+     "Pancreas": 2,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 5,
+     "Stomach": 2,
+     "Tonsil": 1,
+     "Uterus, NOS": 3
+    }
+   }
+  },
+  "svm": {
+   "best": {
+    "clf__C": "0.1",
+    "clf__kernel": "linear"
+   },
+   "accuracy": 0.9712990936555891,
+   "accuracy_cp95": [
+    0.955541715848322,
+    0.9826336154173972
+   ],
+   "errors": 19,
+   "balanced_accuracy": 0.9665991439932029,
+   "balanced_accuracy_boot95": [
+    0.9503013142210717,
+    0.9805977867752357
+   ],
+   "organ_accuracy": 0.9969788519637462,
+   "organ_errors": 2,
+   "log_loss": 0.07775675385190141,
+   "brier": 0.03927885321482176,
+   "ece": 0.018071098187311237,
+   "recall": {
+    "BRCA": 0.9848484848484849,
+    "GBM": 0.9948186528497409,
+    "LUAD": 0.9692982456140351,
+    "LUSC": 0.9174311926605505
+   },
+   "confusion": [
+    [
+     130,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     192,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     221,
+     7,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     9,
+     100,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "share_above_099": 0.5785498489425982,
+   "errors_above_099": 0,
+   "oos_max_prob_median": 0.8277909999999999,
+   "oos_share_above_09": 0.35371517027863775,
+   "inscope_correct_share_above_09": 0.9206842923794712,
+   "oos_auroc_maxprob": 0.9066793794954775,
+   "oos_assigned": {
+    "BRCA": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 1,
+     "Gum": 0,
+     "Kidney": 2,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 1,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 2,
+     "Ovary": 6,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 1,
+     "Skin": 136,
+     "Stomach": 1,
+     "Tonsil": 0,
+     "Uterus, NOS": 10
+    },
+    "GBM": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 3,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 0,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 26,
+     "Stomach": 1,
+     "Tonsil": 0,
+     "Uterus, NOS": 1
+    },
+    "LUAD": {
+     "Base of tongue": 0,
+     "Colon": 105,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 255,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 20,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 65,
+     "Pancreas": 158,
+     "Rectum": 1,
+     "Retroperitoneum and peritoneum": 8,
+     "Skin": 0,
+     "Stomach": 147,
+     "Tonsil": 0,
+     "Uterus, NOS": 223
+    },
+    "LUSC": {
+     "Base of tongue": 1,
+     "Colon": 0,
+     "Floor of mouth": 17,
+     "Gum": 3,
+     "Kidney": 1,
+     "Larynx": 49,
+     "Lip": 4,
+     "Oropharynx": 4,
+     "Other and ill-defined sites": 2,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 5,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 2,
+     "Other and unspecified parts of tongue": 19,
+     "Ovary": 0,
+     "Pancreas": 3,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 0,
+     "Stomach": 2,
+     "Tonsil": 1,
+     "Uterus, NOS": 6
+    }
+   }
+  },
+  "xgb": {
+   "best": {
+    "clf__learning_rate": "0.1",
+    "clf__max_depth": "3"
+   },
+   "accuracy": 0.9894259818731118,
+   "accuracy_cp95": [
+    0.9783354601296201,
+    0.9957384226802176
+   ],
+   "errors": 7,
+   "balanced_accuracy": 0.9875362143891839,
+   "balanced_accuracy_boot95": [
+    0.9775499520381322,
+    0.995667582765865
+   ],
+   "organ_accuracy": 1.0,
+   "organ_errors": 0,
+   "log_loss": 0.05019448255953246,
+   "brier": 0.022348961775152495,
+   "ece": 0.014780778764237786,
+   "recall": {
+    "BRCA": 1.0,
+    "GBM": 1.0,
+    "LUAD": 0.9868421052631579,
+    "LUSC": 0.963302752293578
+   },
+   "confusion": [
+    [
+     132,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     193,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     225,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     105,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "share_above_099": 0.7673716012084593,
+   "errors_above_099": 0,
+   "oos_max_prob_median": 0.6810994744300842,
+   "oos_share_above_09": 0.21517027863777088,
+   "inscope_correct_share_above_09": 0.9541984732824428,
+   "oos_auroc_maxprob": 0.9617808404964784,
+   "oos_assigned": {
+    "BRCA": {
+     "Base of tongue": 0,
+     "Colon": 2,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 42,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 19,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 55,
+     "Pancreas": 2,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 9,
+     "Skin": 28,
+     "Stomach": 1,
+     "Tonsil": 0,
+     "Uterus, NOS": 132
+    },
+    "GBM": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 58,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 0,
+     "Pancreas": 1,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 116,
+     "Stomach": 3,
+     "Tonsil": 0,
+     "Uterus, NOS": 0
+    },
+    "LUAD": {
+     "Base of tongue": 0,
+     "Colon": 102,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 159,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 2,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 16,
+     "Pancreas": 154,
+     "Rectum": 1,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 0,
+     "Stomach": 145,
+     "Tonsil": 0,
+     "Uterus, NOS": 97
+    },
+    "LUSC": {
+     "Base of tongue": 1,
+     "Colon": 1,
+     "Floor of mouth": 18,
+     "Gum": 3,
+     "Kidney": 2,
+     "Larynx": 49,
+     "Lip": 4,
+     "Oropharynx": 4,
+     "Other and ill-defined sites": 2,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 5,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 2,
+     "Other and unspecified parts of tongue": 21,
+     "Ovary": 0,
+     "Pancreas": 4,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 18,
+     "Stomach": 2,
+     "Tonsil": 1,
+     "Uterus, NOS": 11
+    }
+   }
+  },
+  "mlp": {
+   "best": {
+    "clf__alpha": "0.0001",
+    "clf__hidden_layer_sizes": "(256, 128)"
+   },
+   "accuracy": 0.9773413897280967,
+   "accuracy_cp95": [
+    0.9629031109985849,
+    0.9872639896590583
+   ],
+   "errors": 15,
+   "balanced_accuracy": 0.975572662891591,
+   "balanced_accuracy_boot95": [
+    0.9622758604976469,
+    0.9877983948205187
+   ],
+   "organ_accuracy": 0.9984894259818731,
+   "organ_errors": 1,
+   "log_loss": 0.06052906470939337,
+   "brier": 0.03128008105054018,
+   "ece": 0.011697175639633708,
+   "recall": {
+    "BRCA": 0.9924242424242424,
+    "GBM": 1.0,
+    "LUAD": 0.9649122807017544,
+    "LUSC": 0.944954128440367
+   },
+   "confusion": [
+    [
+     131,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     193,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     220,
+     8,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     6,
+     103,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "share_above_099": 0.8670694864048338,
+   "errors_above_099": 1,
+   "oos_max_prob_median": 0.9662764966487885,
+   "oos_share_above_09": 0.6269349845201239,
+   "inscope_correct_share_above_09": 0.9613601236476044,
+   "oos_auroc_maxprob": 0.8757400877348873,
+   "oos_assigned": {
+    "BRCA": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 1,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 10,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 27,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 4,
+     "Skin": 24,
+     "Stomach": 0,
+     "Tonsil": 0,
+     "Uterus, NOS": 1
+    },
+    "GBM": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 26,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 1,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 120,
+     "Stomach": 3,
+     "Tonsil": 0,
+     "Uterus, NOS": 5
+    },
+    "LUAD": {
+     "Base of tongue": 0,
+     "Colon": 105,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 224,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 11,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 43,
+     "Pancreas": 158,
+     "Rectum": 1,
+     "Retroperitoneum and peritoneum": 5,
+     "Skin": 1,
+     "Stomach": 143,
+     "Tonsil": 0,
+     "Uterus, NOS": 226
+    },
+    "LUSC": {
+     "Base of tongue": 1,
+     "Colon": 0,
+     "Floor of mouth": 18,
+     "Gum": 3,
+     "Kidney": 1,
+     "Larynx": 49,
+     "Lip": 4,
+     "Oropharynx": 4,
+     "Other and ill-defined sites": 2,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 5,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 2,
+     "Other and unspecified parts of tongue": 21,
+     "Ovary": 0,
+     "Pancreas": 3,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 17,
+     "Stomach": 4,
+     "Tonsil": 1,
+     "Uterus, NOS": 6
+    },
+    "PRAD": {
+     "Base of tongue": 0,
+     "Colon": 0,
+     "Floor of mouth": 0,
+     "Gum": 0,
+     "Kidney": 9,
+     "Larynx": 0,
+     "Lip": 0,
+     "Oropharynx": 0,
+     "Other and ill-defined sites": 0,
+     "Other and ill-defined sites in lip, oral cavity and pharynx": 0,
+     "Other and unspecified female genital organs": 0,
+     "Other and unspecified parts of mouth": 0,
+     "Other and unspecified parts of tongue": 0,
+     "Ovary": 0,
+     "Pancreas": 0,
+     "Rectum": 0,
+     "Retroperitoneum and peritoneum": 0,
+     "Skin": 0,
+     "Stomach": 1,
+     "Tonsil": 0,
+     "Uterus, NOS": 2
+    }
+   },
+   "seed_errors": [
+    16,
+    14,
+    15,
+    17,
+    18
+   ]
+  }
+ },
+ "mcnemar": [
+  {
+   "a": "lr",
+   "b": "svm",
+   "a_only_correct": 4,
+   "b_only_correct": 4,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "a": "lr",
+   "b": "xgb",
+   "a_only_correct": 0,
+   "b_only_correct": 12,
+   "p": 0.00048828125,
+   "p_holm": 0.0029296875
+  },
+  {
+   "a": "lr",
+   "b": "mlp",
+   "a_only_correct": 3,
+   "b_only_correct": 7,
+   "p": 0.34375,
+   "p_holm": 0.6875
+  },
+  {
+   "a": "svm",
+   "b": "xgb",
+   "a_only_correct": 0,
+   "b_only_correct": 12,
+   "p": 0.00048828125,
+   "p_holm": 0.0029296875
+  },
+  {
+   "a": "svm",
+   "b": "mlp",
+   "a_only_correct": 1,
+   "b_only_correct": 5,
+   "p": 0.21875,
+   "p_holm": 0.65625
+  },
+  {
+   "a": "xgb",
+   "b": "mlp",
+   "a_only_correct": 8,
+   "b_only_correct": 0,
+   "p": 0.0078125,
+   "p_holm": 0.03125
+  }
+ ],
+ "misclassified": [
+  {
+   "model": "lr",
+   "participant": "01BR043",
+   "true": "BRCA",
+   "pred": "LUSC",
+   "p_pred": 0.7371670007705688,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "09BR004",
+   "true": "BRCA",
+   "pred": "LUAD",
+   "p_pred": 0.8095139861106873,
+   "diagnosis": "Infiltrating duct carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C243048",
+   "true": "GBM",
+   "pred": "LGG",
+   "p_pred": 0.7411249876022339,
+   "diagnosis": "Glioblastoma"
+  },
+  {
+   "model": "lr",
+   "participant": "C3L-01000",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.9295229911804199,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3L-02629",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.9530329704284668,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3L-02648",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.5143439769744873,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3L-02665",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.8751509785652161,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3L-02984",
+   "true": "GBM",
+   "pred": "LGG",
+   "p_pred": 0.7094680070877075,
+   "diagnosis": "Glioblastoma"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-00211",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.5534399747848511,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-00247",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.6830689907073975,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-02192",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.6318489909172058,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-02718",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.9757540225982666,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-02728",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.6901220083236694,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-02922",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.46147099137306213,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-03080",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.6251670122146606,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-03092",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.9844110012054443,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-03452",
+   "true": "GBM",
+   "pred": "LGG",
+   "p_pred": 0.5862380266189575,
+   "diagnosis": "Glioblastoma"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-04683",
+   "true": "GBM",
+   "pred": "LGG",
+   "p_pred": 0.755374014377594,
+   "diagnosis": "Glioblastoma"
+  },
+  {
+   "model": "lr",
+   "participant": "C3N-04687",
+   "true": "GBM",
+   "pred": "LGG",
+   "p_pred": 0.7299529910087585,
+   "diagnosis": "Glioblastoma"
+  },
+  {
+   "model": "svm",
+   "participant": "01BR043",
+   "true": "BRCA",
+   "pred": "LUSC",
+   "p_pred": 0.527623,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "09BR004",
+   "true": "BRCA",
+   "pred": "LUAD",
+   "p_pred": 0.639913,
+   "diagnosis": "Infiltrating duct carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3L-01000",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.813294,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3L-02629",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.856987,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3L-02648",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.511202,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3L-02665",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.751923,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3L-04365",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.536986,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-00211",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.586219,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-00247",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.536704,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-02089",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.574382,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-02192",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.720134,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-02718",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.951401,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-02728",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.713942,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-02922",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.49809,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-03080",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.639438,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-03092",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.936859,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-03424",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.509974,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-03486",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.570106,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "svm",
+   "participant": "C3N-04687",
+   "true": "GBM",
+   "pred": "LGG",
+   "p_pred": 0.937014,
+   "diagnosis": "Glioblastoma"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3L-01000",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.9511160254478455,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3L-02629",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.8422470092773438,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3L-02665",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.8332499861717224,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3N-02718",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.9846240282058716,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3N-02728",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.5903480052947998,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3N-02922",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.5029919743537903,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "xgb",
+   "participant": "C3N-03092",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.9756280183792114,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "01BR043",
+   "true": "BRCA",
+   "pred": "LUSC",
+   "p_pred": 0.8928189873695374,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3L-00083",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.5058190226554871,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3L-01000",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.7789000272750854,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3L-02629",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.966185986995697,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3L-02665",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.6406559944152832,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3L-04365",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.5777760148048401,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-00211",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.6582729816436768,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-00247",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.6455640196800232,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-02089",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.5137379765510559,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-02192",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.7375929951667786,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-02718",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.99760901927948,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-02728",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.7052050232887268,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-02922",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.5444880127906799,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-03080",
+   "true": "LUAD",
+   "pred": "LUSC",
+   "p_pred": 0.7953280210494995,
+   "diagnosis": "Adenocarcinoma, NOS"
+  },
+  {
+   "model": "mlp",
+   "participant": "C3N-03092",
+   "true": "LUSC",
+   "pred": "LUAD",
+   "p_pred": 0.9769880175590515,
+   "diagnosis": "Squamous cell carcinoma, NOS"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "files": 1875,
+ "participants": 1730,
+ "primary": 1693,
+ "normal": 166,
+ "recurrent_or_metastatic": 16,
+ "normal_with_own_primary": 109,
+ "n_genes": 36863,
+ "n_protein_coding": 19962,
+ "n_lncRNA": 16901,
+ "n_chrY": 142
+}

@@ -1,0 +1,678 @@
+{
+ "config": "no_sexgenes",
+ "n_folds": 5,
+ "topk": 20,
+ "jaccard_mean": 0.6226978818283165,
+ "jaccard_min": 0.5384615384615384,
+ "jaccard_max": 0.7391304347826086,
+ "n_genes_ever_topk": 30,
+ "n_genes_always_topk": 11,
+ "share_chrY_mean": 0.0,
+ "share_chrY_range": [
+  0.0,
+  0.0
+ ],
+ "share_xist_mean": 0.0,
+ "share_xist_range": [
+  0.0,
+  0.0
+ ],
+ "folds": [
+  {
+   "rep": 0,
+   "fold": 0,
+   "chrY": 0.0,
+   "xist": 0.0,
+   "chrY_in_filter": 0,
+   "xist_in_filter": false
+  },
+  {
+   "rep": 0,
+   "fold": 1,
+   "chrY": 0.0,
+   "xist": 0.0,
+   "chrY_in_filter": 0,
+   "xist_in_filter": false
+  },
+  {
+   "rep": 0,
+   "fold": 2,
+   "chrY": 0.0,
+   "xist": 0.0,
+   "chrY_in_filter": 0,
+   "xist_in_filter": false
+  },
+  {
+   "rep": 0,
+   "fold": 3,
+   "chrY": 0.0,
+   "xist": 0.0,
+   "chrY_in_filter": 0,
+   "xist_in_filter": false
+  },
+  {
+   "rep": 0,
+   "fold": 4,
+   "chrY": 0.0,
+   "xist": 0.0,
+   "chrY_in_filter": 0,
+   "xist_in_filter": false
+  }
+ ],
+ "top_genes": [
+  {
+   "gene_id": "ENSG00000110484.7",
+   "gene_name": "SCGB2A2",
+   "gene_type": "protein_coding",
+   "chrom": "chr11",
+   "mean_abs_shap": 0.7553932547569275,
+   "sd_abs_shap": 0.14642094893038424,
+   "topk_frequency": 5,
+   "dominant_class": "BRCA"
+  },
+  {
+   "gene_id": "ENSG00000167034.10",
+   "gene_name": "NKX3-1",
+   "gene_type": "protein_coding",
+   "chrom": "chr8",
+   "mean_abs_shap": 0.6465094208717346,
+   "sd_abs_shap": 0.18932155027534195,
+   "topk_frequency": 5,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000206172.8",
+   "gene_name": "HBA1",
+   "gene_type": "protein_coding",
+   "chrom": "chr16",
+   "mean_abs_shap": 0.5904232263565063,
+   "sd_abs_shap": 0.14350396890649358,
+   "topk_frequency": 5,
+   "dominant_class": "GBM"
+  },
+  {
+   "gene_id": "ENSG00000275563.1",
+   "gene_name": "AL929601.3",
+   "gene_type": "lncRNA",
+   "chrom": "chr14",
+   "mean_abs_shap": 0.5800124108791351,
+   "sd_abs_shap": 0.190184389548178,
+   "topk_frequency": 5,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000167749.11",
+   "gene_name": "KLK4",
+   "gene_type": "protein_coding",
+   "chrom": "chr19",
+   "mean_abs_shap": 0.5228773891925812,
+   "sd_abs_shap": 0.0827751690050522,
+   "topk_frequency": 5,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000107485.18",
+   "gene_name": "GATA3",
+   "gene_type": "protein_coding",
+   "chrom": "chr10",
+   "mean_abs_shap": 0.49678981900215147,
+   "sd_abs_shap": 0.06979432587504808,
+   "topk_frequency": 5,
+   "dominant_class": "BRCA"
+  },
+  {
+   "gene_id": "ENSG00000168878.19",
+   "gene_name": "SFTPB",
+   "gene_type": "protein_coding",
+   "chrom": "chr2",
+   "mean_abs_shap": 0.46414558291435243,
+   "sd_abs_shap": 0.10436723863014177,
+   "topk_frequency": 5,
+   "dominant_class": "LUAD"
+  },
+  {
+   "gene_id": "ENSG00000104447.13",
+   "gene_name": "TRPS1",
+   "gene_type": "protein_coding",
+   "chrom": "chr8",
+   "mean_abs_shap": 0.4623920440673828,
+   "sd_abs_shap": 0.0944579538200425,
+   "topk_frequency": 5,
+   "dominant_class": "BRCA"
+  },
+  {
+   "gene_id": "ENSG00000275234.1",
+   "gene_name": "AC010503.4",
+   "gene_type": "lncRNA",
+   "chrom": "chr19",
+   "mean_abs_shap": 0.43015554547309875,
+   "sd_abs_shap": 0.103096619236929,
+   "topk_frequency": 5,
+   "dominant_class": "GBM"
+  },
+  {
+   "gene_id": "ENSG00000171345.13",
+   "gene_name": "KRT19",
+   "gene_type": "protein_coding",
+   "chrom": "chr17",
+   "mean_abs_shap": 0.37931649684906005,
+   "sd_abs_shap": 0.0890509592026583,
+   "topk_frequency": 4,
+   "dominant_class": "GBM"
+  },
+  {
+   "gene_id": "ENSG00000103241.7",
+   "gene_name": "FOXF1",
+   "gene_type": "protein_coding",
+   "chrom": "chr16",
+   "mean_abs_shap": 0.3609851002693176,
+   "sd_abs_shap": 0.013593490530530486,
+   "topk_frequency": 5,
+   "dominant_class": "BRCA"
+  },
+  {
+   "gene_id": "ENSG00000167751.13",
+   "gene_name": "KLK2",
+   "gene_type": "protein_coding",
+   "chrom": "chr19",
+   "mean_abs_shap": 0.35621820390224457,
+   "sd_abs_shap": 0.11803499378879567,
+   "topk_frequency": 3,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000159184.8",
+   "gene_name": "HOXB13",
+   "gene_type": "protein_coding",
+   "chrom": "chr17",
+   "mean_abs_shap": 0.3438046336174011,
+   "sd_abs_shap": 0.0669327140025913,
+   "topk_frequency": 4,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000185686.18",
+   "gene_name": "PRAME",
+   "gene_type": "protein_coding",
+   "chrom": "chr22",
+   "mean_abs_shap": 0.3309982419013977,
+   "sd_abs_shap": 0.05531837816404314,
+   "topk_frequency": 5,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000196260.5",
+   "gene_name": "SFTA2",
+   "gene_type": "protein_coding",
+   "chrom": "chr6",
+   "mean_abs_shap": 0.3292819172143936,
+   "sd_abs_shap": 0.11012447352086238,
+   "topk_frequency": 3,
+   "dominant_class": "LUAD"
+  },
+  {
+   "gene_id": "ENSG00000136944.19",
+   "gene_name": "LMX1B",
+   "gene_type": "protein_coding",
+   "chrom": "chr9",
+   "mean_abs_shap": 0.3257874518632889,
+   "sd_abs_shap": 0.10831352569545866,
+   "topk_frequency": 4,
+   "dominant_class": "BRCA"
+  },
+  {
+   "gene_id": "ENSG00000105270.15",
+   "gene_name": "CLIP3",
+   "gene_type": "protein_coding",
+   "chrom": "chr19",
+   "mean_abs_shap": 0.3251193016767502,
+   "sd_abs_shap": 0.09452359448584281,
+   "topk_frequency": 4,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000136352.19",
+   "gene_name": "NKX2-1",
+   "gene_type": "protein_coding",
+   "chrom": "chr14",
+   "mean_abs_shap": 0.3174863666296005,
+   "sd_abs_shap": 0.08289242250887002,
+   "topk_frequency": 3,
+   "dominant_class": "LUAD"
+  },
+  {
+   "gene_id": "ENSG00000129244.9",
+   "gene_name": "ATP1B2",
+   "gene_type": "protein_coding",
+   "chrom": "chr17",
+   "mean_abs_shap": 0.3117837257683277,
+   "sd_abs_shap": 0.25069267415905744,
+   "topk_frequency": 2,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000142515.15",
+   "gene_name": "KLK3",
+   "gene_type": "protein_coding",
+   "chrom": "chr19",
+   "mean_abs_shap": 0.2895037174224854,
+   "sd_abs_shap": 0.05508500000022136,
+   "topk_frequency": 3,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000158715.6",
+   "gene_name": "SLC45A3",
+   "gene_type": "protein_coding",
+   "chrom": "chr1",
+   "mean_abs_shap": 0.28098324239253997,
+   "sd_abs_shap": 0.06537587587677661,
+   "topk_frequency": 2,
+   "dominant_class": "PRAD"
+  },
+  {
+   "gene_id": "ENSG00000205420.11",
+   "gene_name": "KRT6A",
+   "gene_type": "protein_coding",
+   "chrom": "chr12",
+   "mean_abs_shap": 0.2738976627588272,
+   "sd_abs_shap": 0.10800331219630133,
+   "topk_frequency": 3,
+   "dominant_class": "LUSC"
+  },
+  {
+   "gene_id": "ENSG00000203785.9",
+   "gene_name": "SPRR2E",
+   "gene_type": "protein_coding",
+   "chrom": "chr1",
+   "mean_abs_shap": 0.2701064199209213,
+   "sd_abs_shap": 0.09285057590236166,
+   "topk_frequency": 2,
+   "dominant_class": "LUSC"
+  },
+  {
+   "gene_id": "ENSG00000105605.7",
+   "gene_name": "CACNG7",
+   "gene_type": "protein_coding",
+   "chrom": "chr19",
+   "mean_abs_shap": 0.25186788141727445,
+   "sd_abs_shap": 0.0871591339042937,
+   "topk_frequency": 1,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000168484.12",
+   "gene_name": "SFTPC",
+   "gene_type": "protein_coding",
+   "chrom": "chr8",
+   "mean_abs_shap": 0.24221751987934112,
+   "sd_abs_shap": 0.0848021967795387,
+   "topk_frequency": 2,
+   "dominant_class": "BRCA"
+  },
+  {
+   "gene_id": "ENSG00000169992.10",
+   "gene_name": "NLGN2",
+   "gene_type": "protein_coding",
+   "chrom": "chr17",
+   "mean_abs_shap": 0.2105221539735794,
+   "sd_abs_shap": 0.05186889800253827,
+   "topk_frequency": 0,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000147689.16",
+   "gene_name": "FAM83A",
+   "gene_type": "protein_coding",
+   "chrom": "chr8",
+   "mean_abs_shap": 0.20589508414268493,
+   "sd_abs_shap": 0.06261042792848655,
+   "topk_frequency": 1,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000122852.15",
+   "gene_name": "SFTPA1",
+   "gene_type": "protein_coding",
+   "chrom": "chr10",
+   "mean_abs_shap": 0.2011530578136444,
+   "sd_abs_shap": 0.037329393830183966,
+   "topk_frequency": 0,
+   "dominant_class": "LUSC"
+  },
+  {
+   "gene_id": "ENSG00000259969.1",
+   "gene_name": "AL049838.1",
+   "gene_type": "lncRNA",
+   "chrom": "chr14",
+   "mean_abs_shap": 0.19535715579986573,
+   "sd_abs_shap": 0.06423645143052487,
+   "topk_frequency": 0,
+   "dominant_class": "LGG"
+  },
+  {
+   "gene_id": "ENSG00000241794.2",
+   "gene_name": "SPRR2A",
+   "gene_type": "protein_coding",
+   "chrom": "chr1",
+   "mean_abs_shap": 0.191532900929451,
+   "sd_abs_shap": 0.07073171392456472,
+   "topk_frequency": 1,
+   "dominant_class": "LUSC"
+  }
+ ],
+ "top_by_class": {
+  "BRCA": [
+   {
+    "gene_name": "SCGB2A2",
+    "chrom": "chr11",
+    "mean_abs_shap": 0.7440198659896851
+   },
+   {
+    "gene_name": "GATA3",
+    "chrom": "chr10",
+    "mean_abs_shap": 0.4906452357769012
+   },
+   {
+    "gene_name": "TRPS1",
+    "chrom": "chr8",
+    "mean_abs_shap": 0.4546933114528656
+   },
+   {
+    "gene_name": "FOXF1",
+    "chrom": "chr16",
+    "mean_abs_shap": 0.3594155013561249
+   },
+   {
+    "gene_name": "LMX1B",
+    "chrom": "chr9",
+    "mean_abs_shap": 0.3237964242696762
+   },
+   {
+    "gene_name": "SFTPC",
+    "chrom": "chr8",
+    "mean_abs_shap": 0.23107048273086547
+   },
+   {
+    "gene_name": "PRLR",
+    "chrom": "chr5",
+    "mean_abs_shap": 0.17346532195806502
+   },
+   {
+    "gene_name": "IRX5",
+    "chrom": "chr16",
+    "mean_abs_shap": 0.14198591113090514
+   },
+   {
+    "gene_name": "AL161908.1",
+    "chrom": "chr9",
+    "mean_abs_shap": 0.12810985073447229
+   },
+   {
+    "gene_name": "AARD",
+    "chrom": "chr8",
+    "mean_abs_shap": 0.12683143615722656
+   }
+  ],
+  "GBM": [
+   {
+    "gene_name": "HBA1",
+    "chrom": "chr16",
+    "mean_abs_shap": 0.5839300036430359
+   },
+   {
+    "gene_name": "AC010503.4",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.4268498241901398
+   },
+   {
+    "gene_name": "KRT19",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.37931649684906005
+   },
+   {
+    "gene_name": "NET1",
+    "chrom": "chr10",
+    "mean_abs_shap": 0.14530424922704696
+   },
+   {
+    "gene_name": "HLA-G",
+    "chrom": "chr6",
+    "mean_abs_shap": 0.13647312223911284
+   },
+   {
+    "gene_name": "MYH14",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.13521705716848373
+   },
+   {
+    "gene_name": "TNS4",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.0957188680768013
+   },
+   {
+    "gene_name": "AL390755.1",
+    "chrom": "chr13",
+    "mean_abs_shap": 0.09520605653524399
+   },
+   {
+    "gene_name": "STARD10",
+    "chrom": "chr11",
+    "mean_abs_shap": 0.09490014016628265
+   },
+   {
+    "gene_name": "LSR",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.08421541154384612
+   }
+  ],
+  "LGG": [
+   {
+    "gene_name": "CLIP3",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.3251193016767502
+   },
+   {
+    "gene_name": "ATP1B2",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.3117837257683277
+   },
+   {
+    "gene_name": "PRAME",
+    "chrom": "chr22",
+    "mean_abs_shap": 0.2971676468849182
+   },
+   {
+    "gene_name": "CACNG7",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.25186788141727445
+   },
+   {
+    "gene_name": "NLGN2",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.2105221539735794
+   },
+   {
+    "gene_name": "AL049838.1",
+    "chrom": "chr14",
+    "mean_abs_shap": 0.19386793076992034
+   },
+   {
+    "gene_name": "GNAO1",
+    "chrom": "chr16",
+    "mean_abs_shap": 0.13627070114016532
+   },
+   {
+    "gene_name": "NACC2",
+    "chrom": "chr9",
+    "mean_abs_shap": 0.13134207651019097
+   },
+   {
+    "gene_name": "HABP4",
+    "chrom": "chr9",
+    "mean_abs_shap": 0.12195671945810319
+   },
+   {
+    "gene_name": "CAPN6",
+    "chrom": "chrX",
+    "mean_abs_shap": 0.11529946401715278
+   }
+  ],
+  "LUAD": [
+   {
+    "gene_name": "SFTA2",
+    "chrom": "chr6",
+    "mean_abs_shap": 0.3271127134561539
+   },
+   {
+    "gene_name": "NKX2-1",
+    "chrom": "chr14",
+    "mean_abs_shap": 0.2954911857843399
+   },
+   {
+    "gene_name": "SFTPB",
+    "chrom": "chr2",
+    "mean_abs_shap": 0.2507816508412361
+   },
+   {
+    "gene_name": "GCNT3",
+    "chrom": "chr15",
+    "mean_abs_shap": 0.13012801557779313
+   },
+   {
+    "gene_name": "SFTA3",
+    "chrom": "chr14",
+    "mean_abs_shap": 0.12807130068540573
+   },
+   {
+    "gene_name": "GALNT12",
+    "chrom": "chr9",
+    "mean_abs_shap": 0.10356262847781181
+   },
+   {
+    "gene_name": "NKX2-1-AS1",
+    "chrom": "chr14",
+    "mean_abs_shap": 0.10127892643213272
+   },
+   {
+    "gene_name": "TMEM92",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.0905904752202332
+   },
+   {
+    "gene_name": "C4BPA",
+    "chrom": "chr1",
+    "mean_abs_shap": 0.08030977807939052
+   },
+   {
+    "gene_name": "FAM83A",
+    "chrom": "chr8",
+    "mean_abs_shap": 0.0795178882777691
+   }
+  ],
+  "LUSC": [
+   {
+    "gene_name": "KRT6A",
+    "chrom": "chr12",
+    "mean_abs_shap": 0.2690486580133438
+   },
+   {
+    "gene_name": "SPRR2E",
+    "chrom": "chr1",
+    "mean_abs_shap": 0.25133509635925294
+   },
+   {
+    "gene_name": "SPRR2A",
+    "chrom": "chr1",
+    "mean_abs_shap": 0.1876325398683548
+   },
+   {
+    "gene_name": "SFTPB",
+    "chrom": "chr2",
+    "mean_abs_shap": 0.18395204991102218
+   },
+   {
+    "gene_name": "SERPINB13",
+    "chrom": "chr18",
+    "mean_abs_shap": 0.16632416397333144
+   },
+   {
+    "gene_name": "TBX4",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.14801980704069137
+   },
+   {
+    "gene_name": "TP63",
+    "chrom": "chr3",
+    "mean_abs_shap": 0.12789673805236818
+   },
+   {
+    "gene_name": "SPRR2D",
+    "chrom": "chr1",
+    "mean_abs_shap": 0.11749427989125252
+   },
+   {
+    "gene_name": "SFTPA1",
+    "chrom": "chr10",
+    "mean_abs_shap": 0.11015968322753907
+   },
+   {
+    "gene_name": "DSG3",
+    "chrom": "chr18",
+    "mean_abs_shap": 0.10451501309871673
+   }
+  ],
+  "PRAD": [
+   {
+    "gene_name": "NKX3-1",
+    "chrom": "chr8",
+    "mean_abs_shap": 0.6465094208717346
+   },
+   {
+    "gene_name": "AL929601.3",
+    "chrom": "chr14",
+    "mean_abs_shap": 0.5800124108791351
+   },
+   {
+    "gene_name": "KLK4",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.4974032402038574
+   },
+   {
+    "gene_name": "KLK2",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.35621820390224457
+   },
+   {
+    "gene_name": "HOXB13",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.3433509230613708
+   },
+   {
+    "gene_name": "KLK3",
+    "chrom": "chr19",
+    "mean_abs_shap": 0.2833080530166626
+   },
+   {
+    "gene_name": "SLC45A3",
+    "chrom": "chr1",
+    "mean_abs_shap": 0.2802000015974045
+   },
+   {
+    "gene_name": "ACP3",
+    "chrom": "chr3",
+    "mean_abs_shap": 0.1248954139649868
+   },
+   {
+    "gene_name": "PRAC1",
+    "chrom": "chr17",
+    "mean_abs_shap": 0.12460279762744904
+   },
+   {
+    "gene_name": "HOXA13",
+    "chrom": "chr7",
+    "mean_abs_shap": 0.04207986518740654
+   }
+  ]
+ }
+}

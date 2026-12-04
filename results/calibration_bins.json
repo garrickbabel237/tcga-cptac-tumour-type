@@ -1,0 +1,22 @@
+{
+ "lr": {
+  "share_above_099": 0.832258064516129,
+  "errors_below_099": 60,
+  "errors": 64
+ },
+ "svm": {
+  "share_above_099": 0.7020527859237536,
+  "errors_below_099": 59,
+  "errors": 60
+ },
+ "xgb": {
+  "share_above_099": 0.8873900293255131,
+  "errors_below_099": 58,
+  "errors": 62
+ },
+ "mlp": {
+  "share_above_099": 0.9117302052785924,
+  "errors_below_099": 55,
+  "errors": 72
+ }
+}

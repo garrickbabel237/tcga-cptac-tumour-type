@@ -1,0 +1,3232 @@
+{
+ "config": "main",
+ "n": 3410,
+ "class_counts": {
+  "BRCA": 1095,
+  "GBM": 284,
+  "LGG": 516,
+  "LUAD": 517,
+  "LUSC": 501,
+  "PRAD": 497
+ },
+ "models": {
+  "lr": {
+   "accuracy": {
+    "mean": 0.9814271749755621,
+    "min": 0.9812316715542522,
+    "max": 0.9818181818181818
+   },
+   "balanced_accuracy": {
+    "mean": 0.978033858771286,
+    "min": 0.9772153383307103,
+    "max": 0.9789070907577266
+   },
+   "macro_f1": {
+    "mean": 0.9776441937710145,
+    "min": 0.9772242900329163,
+    "max": 0.9780730083636552
+   },
+   "macro_auc": {
+    "mean": 0.9989138164881589,
+    "min": 0.9988545560632854,
+    "max": 0.9989768198599274
+   },
+   "log_loss": {
+    "mean": 0.061265487525178776,
+    "min": 0.0601475824240034,
+    "max": 0.062416455734263465
+   },
+   "brier": {
+    "mean": 0.03061176572705246,
+    "min": 0.029848717968295392,
+    "max": 0.03103902029756092
+   },
+   "ece": {
+    "mean": 0.004912703026191712,
+    "min": 0.004481550483060373,
+    "max": 0.005309184572913402
+   },
+   "rep0": {
+    "n": 3410,
+    "errors": 64,
+    "accuracy": 0.9812316715542522,
+    "balanced_accuracy": 0.9772153383307103,
+    "macro_f1": 0.9772242900329163,
+    "macro_auc": 0.9989768198599274,
+    "log_loss": 0.06123242441726947,
+    "brier": 0.03103902029756092,
+    "ece": 0.004947374022601359,
+    "recall": {
+     "BRCA": 0.9972602739726028,
+     "GBM": 0.9683098591549296,
+     "LGG": 0.9844961240310077,
+     "LUAD": 0.9671179883945842,
+     "LUSC": 0.9461077844311377,
+     "PRAD": 1.0
+    }
+   },
+   "rep0_accuracy_cp95": [
+    0.9760957332122415,
+    0.9855168578641214
+   ],
+   "errors_per_repeat": [
+    64,
+    64,
+    62
+   ],
+   "rep0_boot95": {
+    "balanced_accuracy": [
+     0.9710586907816798,
+     0.9825834978187034
+    ],
+    "macro_auc": [
+     0.9983218171929619,
+     0.9994506172127178
+    ]
+   },
+   "confusion_all_repeats": [
+    [
+     3276,
+     3,
+     0,
+     0,
+     6,
+     0
+    ],
+    [
+     1,
+     832,
+     19,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     22,
+     1525,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1498,
+     53,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     84,
+     1418,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1491
+    ]
+   ],
+   "best_params": [
+    {
+     "rep": 0,
+     "fold": 0,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 0,
+     "fold": 1,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 0,
+     "fold": 2,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 0,
+     "fold": 3,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 0,
+     "fold": 4,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 1,
+     "fold": 0,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 1,
+     "fold": 1,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 1,
+     "fold": 2,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 1,
+     "fold": 3,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 1,
+     "fold": 4,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 2,
+     "fold": 0,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 2,
+     "fold": 1,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 2,
+     "fold": 2,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 2,
+     "fold": 3,
+     "clf__C": "0.01"
+    },
+    {
+     "rep": 2,
+     "fold": 4,
+     "clf__C": "0.01"
+    }
+   ],
+   "fit_seconds": 371.2917733192444
+  },
+  "svm": {
+   "accuracy": {
+    "mean": 0.9830889540566959,
+    "min": 0.9824046920821115,
+    "max": 0.9841642228739003
+   },
+   "balanced_accuracy": {
+    "mean": 0.9797024328756666,
+    "min": 0.9783468329148347,
+    "max": 0.9813087348304079
+   },
+   "macro_f1": {
+    "mean": 0.9799645468026839,
+    "min": 0.9788896360492644,
+    "max": 0.9814196956773568
+   },
+   "macro_auc": {
+    "mean": 0.9990042253216272,
+    "min": 0.998791355531158,
+    "max": 0.9991303419261994
+   },
+   "log_loss": {
+    "mean": 0.057202467823380565,
+    "min": 0.05635256201526658,
+    "max": 0.058571691776936864
+   },
+   "brier": {
+    "mean": 0.027668047245012123,
+    "min": 0.027470765074725807,
+    "max": 0.027803814288296976
+   },
+   "ece": {
+    "mean": 0.011055532037150907,
+    "min": 0.01020086509594397,
+    "max": 0.0116058254686814
+   },
+   "rep0": {
+    "n": 3410,
+    "errors": 60,
+    "accuracy": 0.9824046920821115,
+    "balanced_accuracy": 0.9783468329148347,
+    "macro_f1": 0.9788896360492644,
+    "macro_auc": 0.9991303419261994,
+    "log_loss": 0.05635256201526658,
+    "brier": 0.027470765074725807,
+    "ece": 0.011359905546827354,
+    "recall": {
+     "BRCA": 0.9981735159817352,
+     "GBM": 0.9683098591549296,
+     "LGG": 0.9903100775193798,
+     "LUAD": 0.965183752417795,
+     "LUSC": 0.9481037924151696,
+     "PRAD": 1.0
+    }
+   },
+   "rep0_accuracy_cp95": [
+    0.9774087236443257,
+    0.9865467584021504
+   ],
+   "errors_per_repeat": [
+    60,
+    54,
+    59
+   ],
+   "rep0_boot95": {
+    "balanced_accuracy": [
+     0.9718037288605598,
+     0.9835327985661392
+    ],
+    "macro_auc": [
+     0.9986492970213076,
+     0.9995120183786504
+    ]
+   },
+   "confusion_all_repeats": [
+    [
+     3279,
+     3,
+     0,
+     0,
+     3,
+     0
+    ],
+    [
+     4,
+     832,
+     16,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     12,
+     1533,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1501,
+     50,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     81,
+     1421,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1491
+    ]
+   ],
+   "best_params": [
+    {
+     "rep": 0,
+     "fold": 0,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 0,
+     "fold": 1,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 0,
+     "fold": 2,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 0,
+     "fold": 3,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 0,
+     "fold": 4,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 1,
+     "fold": 0,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 1,
+     "fold": 1,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 1,
+     "fold": 2,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 1,
+     "fold": 3,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 1,
+     "fold": 4,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 2,
+     "fold": 0,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 2,
+     "fold": 1,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 2,
+     "fold": 2,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 2,
+     "fold": 3,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    },
+    {
+     "rep": 2,
+     "fold": 4,
+     "clf__C": "0.1",
+     "clf__kernel": "linear"
+    }
+   ],
+   "fit_seconds": 3471.661038160324
+  },
+  "xgb": {
+   "accuracy": {
+    "mean": 0.9819159335288368,
+    "min": 0.9818181818181818,
+    "max": 0.9821114369501466
+   },
+   "balanced_accuracy": {
+    "mean": 0.97841721822833,
+    "min": 0.9783600355069441,
+    "max": 0.9785122425084661
+   },
+   "macro_f1": {
+    "mean": 0.9785721791165877,
+    "min": 0.9784292693526545,
+    "max": 0.9788256290119977
+   },
+   "macro_auc": {
+    "mean": 0.9992489810063461,
+    "min": 0.999159912472663,
+    "max": 0.9993591502878424
+   },
+   "log_loss": {
+    "mean": 0.05561956994287442,
+    "min": 0.05387275886440412,
+    "max": 0.057314473704468225
+   },
+   "brier": {
+    "mean": 0.027664504142749544,
+    "min": 0.027402764970639728,
+    "max": 0.028143565282858482
+   },
+   "ece": {
+    "mean": 0.007124084359506494,
+    "min": 0.005838675862533303,
+    "max": 0.009253824001882785
+   },
+   "rep0": {
+    "n": 3410,
+    "errors": 62,
+    "accuracy": 0.9818181818181818,
+    "balanced_accuracy": 0.9783600355069441,
+    "macro_f1": 0.9784616389851107,
+    "macro_auc": 0.999159912472663,
+    "log_loss": 0.055671477259750905,
+    "brier": 0.027402764970639728,
+    "ece": 0.009253824001882785,
+    "recall": {
+     "BRCA": 0.9972602739726028,
+     "GBM": 0.9753521126760564,
+     "LGG": 0.9903100775193798,
+     "LUAD": 0.9671179883945842,
+     "LUSC": 0.9401197604790419,
+     "PRAD": 1.0
+    }
+   },
+   "rep0_accuracy_cp95": [
+    0.976751634787699,
+    0.9860324152927494
+   ],
+   "errors_per_repeat": [
+    62,
+    61,
+    62
+   ],
+   "rep0_boot95": {
+    "balanced_accuracy": [
+     0.9728878391224476,
+     0.9838085951632918
+    ],
+    "macro_auc": [
+     0.9986367953678752,
+     0.9995822532365068
+    ]
+   },
+   "confusion_all_repeats": [
+    [
+     3277,
+     4,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     831,
+     21,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     14,
+     1531,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     1500,
+     47,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     88,
+     1415,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1491
+    ]
+   ],
+   "best_params": [
+    {
+     "rep": 0,
+     "fold": 0,
+     "clf__learning_rate": "0.3",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 0,
+     "fold": 1,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 0,
+     "fold": 2,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 0,
+     "fold": 3,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 0,
+     "fold": 4,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 1,
+     "fold": 0,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 1,
+     "fold": 1,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 1,
+     "fold": 2,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 1,
+     "fold": 3,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 1,
+     "fold": 4,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 2,
+     "fold": 0,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 2,
+     "fold": 1,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 2,
+     "fold": 2,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 2,
+     "fold": 3,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    },
+    {
+     "rep": 2,
+     "fold": 4,
+     "clf__learning_rate": "0.1",
+     "clf__max_depth": "3"
+    }
+   ],
+   "fit_seconds": 7450.909505367279
+  },
+  "mlp": {
+   "accuracy": {
+    "mean": 0.9788856304985337,
+    "min": 0.9771260997067449,
+    "max": 0.9806451612903225
+   },
+   "balanced_accuracy": {
+    "mean": 0.9753630449668469,
+    "min": 0.9738323794698113,
+    "max": 0.9776247716749618
+   },
+   "macro_f1": {
+    "mean": 0.9740442431512596,
+    "min": 0.972444891490274,
+    "max": 0.9761650061033803
+   },
+   "macro_auc": {
+    "mean": 0.9987445464278926,
+    "min": 0.9985874012145839,
+    "max": 0.9988993762314774
+   },
+   "log_loss": {
+    "mean": 0.08936478269894559,
+    "min": 0.08677163437913434,
+    "max": 0.09381063784677642
+   },
+   "brier": {
+    "mean": 0.0360811929546665,
+    "min": 0.034862481544353036,
+    "max": 0.03678001494772975
+   },
+   "ece": {
+    "mean": 0.011505606460861828,
+    "min": 0.010183620431796502,
+    "max": 0.012511283219081086
+   },
+   "rep0": {
+    "n": 3410,
+    "errors": 72,
+    "accuracy": 0.9788856304985337,
+    "balanced_accuracy": 0.9746319837557674,
+    "macro_f1": 0.9735228318601244,
+    "macro_auc": 0.9988993762314774,
+    "log_loss": 0.08677163437913434,
+    "brier": 0.0366010823719167,
+    "ece": 0.012511283219081086,
+    "recall": {
+     "BRCA": 0.9972602739726028,
+     "GBM": 0.9683098591549296,
+     "LGG": 0.9709302325581395,
+     "LUAD": 0.965183752417795,
+     "LUSC": 0.9461077844311377,
+     "PRAD": 1.0
+    }
+   },
+   "rep0_accuracy_cp95": [
+    0.9734829858869607,
+    0.9834435363801595
+   ],
+   "errors_per_repeat": [
+    72,
+    78,
+    66
+   ],
+   "rep0_boot95": {
+    "balanced_accuracy": [
+     0.9687570832399944,
+     0.9801972984512984
+    ],
+    "macro_auc": [
+     0.9984073528285173,
+     0.9992735768581752
+    ]
+   },
+   "confusion_all_repeats": [
+    [
+     3275,
+     3,
+     0,
+     0,
+     7,
+     0
+    ],
+    [
+     1,
+     833,
+     18,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     41,
+     1507,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     1495,
+     54,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     86,
+     1414,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1490
+    ]
+   ],
+   "best_params": [
+    {
+     "rep": 0,
+     "fold": 0,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 0,
+     "fold": 1,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 0,
+     "fold": 2,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256]"
+    },
+    {
+     "rep": 0,
+     "fold": 3,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 0,
+     "fold": 4,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 1,
+     "fold": 0,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 1,
+     "fold": 1,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 1,
+     "fold": 2,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 1,
+     "fold": 3,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 1,
+     "fold": 4,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 2,
+     "fold": 0,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 2,
+     "fold": 1,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 2,
+     "fold": 2,
+     "clf__alpha": "0.0001",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 2,
+     "fold": 3,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    },
+    {
+     "rep": 2,
+     "fold": 4,
+     "clf__alpha": "0.01",
+     "clf__hidden_layer_sizes": "[256, 128]"
+    }
+   ],
+   "fit_seconds": 1747.2516477108002,
+   "seed_errors_per_repeat": {
+    "0": [
+     95,
+     89,
+     74
+    ],
+    "1": [
+     85,
+     82,
+     89
+    ],
+    "2": [
+     84,
+     85,
+     78
+    ],
+    "3": [
+     86,
+     91,
+     81
+    ],
+    "4": [
+     78,
+     81,
+     83
+    ]
+   },
+   "seed_fold_acc_sd_mean": 0.00370888362592946,
+   "seed_fold_acc_range_max": 0.016152716593245242
+  }
+ },
+ "misclassified_rep0": {
+  "lr": [
+   {
+    "barcode": "TCGA-06-0129-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.836637020111084,
+    "p_true": 0.16278678178787231
+   },
+   {
+    "barcode": "TCGA-06-5859-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.4998563826084137,
+    "p_true": 0.4992651343345642
+   },
+   {
+    "barcode": "TCGA-15-1444-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8814038038253784,
+    "p_true": 0.11824697256088257
+   },
+   {
+    "barcode": "TCGA-19-5960-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8642409443855286,
+    "p_true": 0.13529378175735474
+   },
+   {
+    "barcode": "TCGA-21-5787-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6173815131187439,
+    "p_true": 0.29392752051353455
+   },
+   {
+    "barcode": "TCGA-22-1005-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9513377547264099,
+    "p_true": 0.037424299865961075
+   },
+   {
+    "barcode": "TCGA-22-1017-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9221574664115906,
+    "p_true": 0.07772460579872131
+   },
+   {
+    "barcode": "TCGA-22-4594-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8842867612838745,
+    "p_true": 0.11329714953899384
+   },
+   {
+    "barcode": "TCGA-22-4596-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9880160689353943,
+    "p_true": 0.011578230187296867
+   },
+   {
+    "barcode": "TCGA-26-1442-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9837348461151123,
+    "p_true": 0.016051657497882843
+   },
+   {
+    "barcode": "TCGA-28-2510-01A",
+    "diagnosis": NaN,
+    "sex": "female",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8723748326301575,
+    "p_true": 0.12720711529254913
+   },
+   {
+    "barcode": "TCGA-28-5207-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.5971975922584534,
+    "p_true": 0.4022316634654999
+   },
+   {
+    "barcode": "TCGA-28-5218-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "BRCA",
+    "p_pred": 0.4753233790397644,
+    "p_true": 0.42060524225234985
+   },
+   {
+    "barcode": "TCGA-32-1970-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.5473501086235046,
+    "p_true": 0.45221975445747375
+   },
+   {
+    "barcode": "TCGA-33-6737-01A",
+    "diagnosis": "Hairy cell leukemia",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9090026021003723,
+    "p_true": 0.09003610908985138
+   },
+   {
+    "barcode": "TCGA-35-5375-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8305188417434692,
+    "p_true": 0.1512838900089264
+   },
+   {
+    "barcode": "TCGA-37-4129-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5326944589614868,
+    "p_true": 0.0034244945272803307
+   },
+   {
+    "barcode": "TCGA-37-4130-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6817949414253235,
+    "p_true": 0.29967665672302246
+   },
+   {
+    "barcode": "TCGA-37-5819-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6010699272155762,
+    "p_true": 0.3923228085041046
+   },
+   {
+    "barcode": "TCGA-38-4630-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6754313707351685,
+    "p_true": 0.21487854421138763
+   },
+   {
+    "barcode": "TCGA-39-5011-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9299479722976685,
+    "p_true": 0.06959614157676697
+   },
+   {
+    "barcode": "TCGA-39-5034-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9636675119400024,
+    "p_true": 0.03357606381177902
+   },
+   {
+    "barcode": "TCGA-43-2576-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9681061506271362,
+    "p_true": 0.019792741164565086
+   },
+   {
+    "barcode": "TCGA-43-2581-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9950839877128601,
+    "p_true": 0.004697652067989111
+   },
+   {
+    "barcode": "TCGA-43-5668-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8956241011619568,
+    "p_true": 0.07444243133068085
+   },
+   {
+    "barcode": "TCGA-44-5643-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.999858021736145,
+    "p_true": 5.9887810493819416e-05
+   },
+   {
+    "barcode": "TCGA-44-7660-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7007770538330078,
+    "p_true": 0.29055696725845337
+   },
+   {
+    "barcode": "TCGA-50-5931-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9850620031356812,
+    "p_true": 0.005477237049490213
+   },
+   {
+    "barcode": "TCGA-50-6590-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6283857822418213,
+    "p_true": 0.2588798701763153
+   },
+   {
+    "barcode": "TCGA-52-7812-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9909680485725403,
+    "p_true": 0.008728411048650742
+   },
+   {
+    "barcode": "TCGA-53-7624-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8518104553222656,
+    "p_true": 0.0896601751446724
+   },
+   {
+    "barcode": "TCGA-55-7570-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6766825318336487,
+    "p_true": 0.3204349875450134
+   },
+   {
+    "barcode": "TCGA-55-7724-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9637901782989502,
+    "p_true": 0.03472133353352547
+   },
+   {
+    "barcode": "TCGA-55-7726-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6544798612594604,
+    "p_true": 0.2063378542661667
+   },
+   {
+    "barcode": "TCGA-55-8204-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9878854751586914,
+    "p_true": 0.010533143766224384
+   },
+   {
+    "barcode": "TCGA-55-8614-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9812790155410767,
+    "p_true": 0.01816721446812153
+   },
+   {
+    "barcode": "TCGA-56-8623-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9812452793121338,
+    "p_true": 0.017384711652994156
+   },
+   {
+    "barcode": "TCGA-60-2714-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7730924487113953,
+    "p_true": 0.2261737585067749
+   },
+   {
+    "barcode": "TCGA-63-6202-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8900243043899536,
+    "p_true": 0.10631563514471054
+   },
+   {
+    "barcode": "TCGA-63-A5MN-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8789725303649902,
+    "p_true": 0.11630304157733917
+   },
+   {
+    "barcode": "TCGA-66-2754-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.907152533531189,
+    "p_true": 0.09098765254020691
+   },
+   {
+    "barcode": "TCGA-66-2756-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6516684889793396,
+    "p_true": 0.34497037529945374
+   },
+   {
+    "barcode": "TCGA-75-6214-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7894685864448547,
+    "p_true": 0.2022581696510315
+   },
+   {
+    "barcode": "TCGA-77-8007-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9965421557426453,
+    "p_true": 0.0028538897167891264
+   },
+   {
+    "barcode": "TCGA-78-8648-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.597754180431366,
+    "p_true": 0.38896414637565613
+   },
+   {
+    "barcode": "TCGA-85-8584-01A",
+    "diagnosis": "Papillary squamous cell carcinoma",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9088855385780334,
+    "p_true": 0.08873160928487778
+   },
+   {
+    "barcode": "TCGA-85-A510-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.669196367263794,
+    "p_true": 0.3271712362766266
+   },
+   {
+    "barcode": "TCGA-85-A513-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8844485282897949,
+    "p_true": 0.11084253340959549
+   },
+   {
+    "barcode": "TCGA-91-6848-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5318767428398132,
+    "p_true": 0.42778241634368896
+   },
+   {
+    "barcode": "TCGA-91-8499-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9633772969245911,
+    "p_true": 0.029800893738865852
+   },
+   {
+    "barcode": "TCGA-AC-A2QH-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "GBM",
+    "p_pred": 0.8737397789955139,
+    "p_true": 0.09667821228504181
+   },
+   {
+    "barcode": "TCGA-AR-A5QQ-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "LUSC",
+    "p_pred": 0.9138776063919067,
+    "p_true": 0.08540420979261398
+   },
+   {
+    "barcode": "TCGA-DU-6402-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.746056318283081,
+    "p_true": 0.2510257661342621
+   },
+   {
+    "barcode": "TCGA-E1-A7YD-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8373952507972717,
+    "p_true": 0.16196133196353912
+   },
+   {
+    "barcode": "TCGA-E1-A7YL-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9237610697746277,
+    "p_true": 0.07563314586877823
+   },
+   {
+    "barcode": "TCGA-E9-A5FL-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "LUSC",
+    "p_pred": 0.9036868810653687,
+    "p_true": 0.09406952559947968
+   },
+   {
+    "barcode": "TCGA-FG-A4MU-01B",
+    "diagnosis": "Mixed glioma",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.515525758266449,
+    "p_true": 0.48250406980514526
+   },
+   {
+    "barcode": "TCGA-HT-7882-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8148525357246399,
+    "p_true": 0.15404680371284485
+   },
+   {
+    "barcode": "TCGA-HT-8011-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.6457334160804749,
+    "p_true": 0.3531603217124939
+   },
+   {
+    "barcode": "TCGA-HT-A61C-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.6785292029380798,
+    "p_true": 0.32004275918006897
+   },
+   {
+    "barcode": "TCGA-L9-A5IP-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6568489074707031,
+    "p_true": 0.3329121172428131
+   },
+   {
+    "barcode": "TCGA-NC-A5HJ-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5716593861579895,
+    "p_true": 0.4263056218624115
+   },
+   {
+    "barcode": "TCGA-O2-A52Q-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7762083411216736,
+    "p_true": 0.2071915566921234
+   },
+   {
+    "barcode": "TCGA-P5-A5F6-01A",
+    "diagnosis": "Oligodendroglioma, NOS",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "LUAD",
+    "p_pred": 0.3023237884044647,
+    "p_true": 0.2470460832118988
+   }
+  ],
+  "svm": [
+   {
+    "barcode": "TCGA-06-0129-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.6250152428808224,
+    "p_true": 0.36917109088526223
+   },
+   {
+    "barcode": "TCGA-06-5859-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.5320372117347635,
+    "p_true": 0.46084648526024413
+   },
+   {
+    "barcode": "TCGA-15-1444-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.5567855877846482,
+    "p_true": 0.438755256336069
+   },
+   {
+    "barcode": "TCGA-19-5960-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9336387741413947,
+    "p_true": 0.05874826855003519
+   },
+   {
+    "barcode": "TCGA-21-5787-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5231185108158917,
+    "p_true": 0.44069598892096407
+   },
+   {
+    "barcode": "TCGA-22-1005-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8790006547893323,
+    "p_true": 0.10489557431532433
+   },
+   {
+    "barcode": "TCGA-22-1017-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6887267227402246,
+    "p_true": 0.3105385355231708
+   },
+   {
+    "barcode": "TCGA-22-4594-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6712210082049408,
+    "p_true": 0.32483733120895736
+   },
+   {
+    "barcode": "TCGA-22-4596-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9480982128945461,
+    "p_true": 0.049556541075475496
+   },
+   {
+    "barcode": "TCGA-26-1442-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9558791124699293,
+    "p_true": 0.04110675387155029
+   },
+   {
+    "barcode": "TCGA-28-2510-01A",
+    "diagnosis": NaN,
+    "sex": "female",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.7658540620630856,
+    "p_true": 0.2295114396735105
+   },
+   {
+    "barcode": "TCGA-28-5207-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.5575967577587535,
+    "p_true": 0.434862557149067
+   },
+   {
+    "barcode": "TCGA-28-5218-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "BRCA",
+    "p_pred": 0.5296975036894666,
+    "p_true": 0.3320311058611153
+   },
+   {
+    "barcode": "TCGA-32-1970-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.6352172089438468,
+    "p_true": 0.3597107148626832
+   },
+   {
+    "barcode": "TCGA-33-6737-01A",
+    "diagnosis": "Hairy cell leukemia",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8642736327771633,
+    "p_true": 0.1335742632053876
+   },
+   {
+    "barcode": "TCGA-35-4123-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5100171885036224,
+    "p_true": 0.48480667302458363
+   },
+   {
+    "barcode": "TCGA-35-5375-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6288316090766315,
+    "p_true": 0.35598621145655707
+   },
+   {
+    "barcode": "TCGA-37-4129-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "BRCA",
+    "p_pred": 0.27566842602899755,
+    "p_true": 0.08961902409802162
+   },
+   {
+    "barcode": "TCGA-37-4130-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7607277030170766,
+    "p_true": 0.2184199654380007
+   },
+   {
+    "barcode": "TCGA-38-4630-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6102748028511518,
+    "p_true": 0.3137701029337503
+   },
+   {
+    "barcode": "TCGA-39-5011-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8129476908906759,
+    "p_true": 0.18590506193585604
+   },
+   {
+    "barcode": "TCGA-39-5034-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7426956180767414,
+    "p_true": 0.2522398079276777
+   },
+   {
+    "barcode": "TCGA-43-2576-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9617724577612877,
+    "p_true": 0.029704545626748676
+   },
+   {
+    "barcode": "TCGA-43-2581-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.975393213700579,
+    "p_true": 0.022574282026931833
+   },
+   {
+    "barcode": "TCGA-43-5668-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8255588821981831,
+    "p_true": 0.16117273310945962
+   },
+   {
+    "barcode": "TCGA-44-5643-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9974804582708273,
+    "p_true": 0.0014214945025578128
+   },
+   {
+    "barcode": "TCGA-44-7660-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.509940426622001,
+    "p_true": 0.4852644282285942
+   },
+   {
+    "barcode": "TCGA-50-5931-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9453919364539056,
+    "p_true": 0.03595947269229467
+   },
+   {
+    "barcode": "TCGA-50-6590-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5586755370040517,
+    "p_true": 0.3721060445180465
+   },
+   {
+    "barcode": "TCGA-52-7812-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9831764992699218,
+    "p_true": 0.016162894598537775
+   },
+   {
+    "barcode": "TCGA-53-7624-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.850544536168003,
+    "p_true": 0.12712117453904223
+   },
+   {
+    "barcode": "TCGA-55-7570-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5676449215459122,
+    "p_true": 0.4274730594930153
+   },
+   {
+    "barcode": "TCGA-55-7724-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8898651481388923,
+    "p_true": 0.10742340003515322
+   },
+   {
+    "barcode": "TCGA-55-7726-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.48457552035004287,
+    "p_true": 0.44420936126893595
+   },
+   {
+    "barcode": "TCGA-55-8204-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9457140712177111,
+    "p_true": 0.051079099496512306
+   },
+   {
+    "barcode": "TCGA-55-8614-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9543873876782704,
+    "p_true": 0.04220940360678858
+   },
+   {
+    "barcode": "TCGA-56-8623-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9112012063277037,
+    "p_true": 0.08174058900931785
+   },
+   {
+    "barcode": "TCGA-60-2714-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5279108117921781,
+    "p_true": 0.47034168358221257
+   },
+   {
+    "barcode": "TCGA-63-6202-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.870377848775928,
+    "p_true": 0.12576116115772032
+   },
+   {
+    "barcode": "TCGA-63-A5MN-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8496768342605053,
+    "p_true": 0.14387176195838733
+   },
+   {
+    "barcode": "TCGA-66-2754-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7957762129330507,
+    "p_true": 0.2007042374589115
+   },
+   {
+    "barcode": "TCGA-66-2756-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5987406030675291,
+    "p_true": 0.39765918313257204
+   },
+   {
+    "barcode": "TCGA-75-6214-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7414218677627815,
+    "p_true": 0.2561390979303898
+   },
+   {
+    "barcode": "TCGA-77-8007-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9888815754773406,
+    "p_true": 0.009168906774040751
+   },
+   {
+    "barcode": "TCGA-78-7155-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6088578993164897,
+    "p_true": 0.3823784341595448
+   },
+   {
+    "barcode": "TCGA-78-8648-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6421138615533208,
+    "p_true": 0.34020514914651906
+   },
+   {
+    "barcode": "TCGA-85-8584-01A",
+    "diagnosis": "Papillary squamous cell carcinoma",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7380964661835364,
+    "p_true": 0.2594690703383081
+   },
+   {
+    "barcode": "TCGA-85-A510-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6251258044052787,
+    "p_true": 0.37074472903666994
+   },
+   {
+    "barcode": "TCGA-85-A513-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7047638229690875,
+    "p_true": 0.28992112511310936
+   },
+   {
+    "barcode": "TCGA-91-8499-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8545509113575985,
+    "p_true": 0.13063767426099268
+   },
+   {
+    "barcode": "TCGA-AC-A2QH-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "GBM",
+    "p_pred": 0.6040011033214311,
+    "p_true": 0.2871608569240194
+   },
+   {
+    "barcode": "TCGA-AR-A5QQ-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "LUSC",
+    "p_pred": 0.6000929751147259,
+    "p_true": 0.3723457381995092
+   },
+   {
+    "barcode": "TCGA-E1-A7YD-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.7850525459324063,
+    "p_true": 0.20953416649462425
+   },
+   {
+    "barcode": "TCGA-E1-A7YL-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8052337211305601,
+    "p_true": 0.18981885041850297
+   },
+   {
+    "barcode": "TCGA-HT-7882-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.5812815578304008,
+    "p_true": 0.2829538502975449
+   },
+   {
+    "barcode": "TCGA-HT-8011-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.5974533021635394,
+    "p_true": 0.39287422775617686
+   },
+   {
+    "barcode": "TCGA-L9-A5IP-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6322779656015433,
+    "p_true": 0.3628729612979074
+   },
+   {
+    "barcode": "TCGA-NC-A5HJ-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6247685299615651,
+    "p_true": 0.3723034721808941
+   },
+   {
+    "barcode": "TCGA-O2-A52Q-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6061588463641785,
+    "p_true": 0.37867569118778605
+   },
+   {
+    "barcode": "TCGA-P5-A5F6-01A",
+    "diagnosis": "Oligodendroglioma, NOS",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "LUAD",
+    "p_pred": 0.24387837595879586,
+    "p_true": 0.0986427970834144
+   }
+  ],
+  "xgb": [
+   {
+    "barcode": "TCGA-06-0129-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.7590658068656921,
+    "p_true": 0.2374957799911499
+   },
+   {
+    "barcode": "TCGA-06-0749-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.5359576344490051,
+    "p_true": 0.4594637453556061
+   },
+   {
+    "barcode": "TCGA-15-1444-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.7916485667228699,
+    "p_true": 0.20319387316703796
+   },
+   {
+    "barcode": "TCGA-19-5960-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9185492396354675,
+    "p_true": 0.06604355573654175
+   },
+   {
+    "barcode": "TCGA-21-5787-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6216542720794678,
+    "p_true": 0.3508041203022003
+   },
+   {
+    "barcode": "TCGA-22-1005-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6087045669555664,
+    "p_true": 0.31988388299942017
+   },
+   {
+    "barcode": "TCGA-22-1017-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9895625710487366,
+    "p_true": 0.009455546736717224
+   },
+   {
+    "barcode": "TCGA-22-4594-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.981571614742279,
+    "p_true": 0.01794826053082943
+   },
+   {
+    "barcode": "TCGA-22-4596-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9864490628242493,
+    "p_true": 0.012410303577780724
+   },
+   {
+    "barcode": "TCGA-26-1442-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9794305562973022,
+    "p_true": 0.0162805188447237
+   },
+   {
+    "barcode": "TCGA-28-2510-01A",
+    "diagnosis": NaN,
+    "sex": "female",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8320314884185791,
+    "p_true": 0.15727825462818146
+   },
+   {
+    "barcode": "TCGA-32-1970-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.6441594362258911,
+    "p_true": 0.35253238677978516
+   },
+   {
+    "barcode": "TCGA-33-6737-01A",
+    "diagnosis": "Hairy cell leukemia",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7509800791740417,
+    "p_true": 0.24147333204746246
+   },
+   {
+    "barcode": "TCGA-35-5375-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7672227621078491,
+    "p_true": 0.17960433661937714
+   },
+   {
+    "barcode": "TCGA-37-4129-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.39249247312545776,
+    "p_true": 0.2200442999601364
+   },
+   {
+    "barcode": "TCGA-38-4630-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.36587953567504883,
+    "p_true": 0.24340789020061493
+   },
+   {
+    "barcode": "TCGA-39-5011-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9885590672492981,
+    "p_true": 0.009492157027125359
+   },
+   {
+    "barcode": "TCGA-39-5034-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9851735830307007,
+    "p_true": 0.01311640627682209
+   },
+   {
+    "barcode": "TCGA-43-2576-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7739127278327942,
+    "p_true": 0.2100084125995636
+   },
+   {
+    "barcode": "TCGA-43-2578-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.4799070358276367,
+    "p_true": 0.46547865867614746
+   },
+   {
+    "barcode": "TCGA-43-2581-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9269810318946838,
+    "p_true": 0.070783331990242
+   },
+   {
+    "barcode": "TCGA-43-5668-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6543552875518799,
+    "p_true": 0.3160913586616516
+   },
+   {
+    "barcode": "TCGA-44-5643-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9996286630630493,
+    "p_true": 0.00021233093866612762
+   },
+   {
+    "barcode": "TCGA-44-7660-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8557450175285339,
+    "p_true": 0.13212984800338745
+   },
+   {
+    "barcode": "TCGA-50-5931-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9971311092376709,
+    "p_true": 0.001641405513510108
+   },
+   {
+    "barcode": "TCGA-52-7812-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9870312809944153,
+    "p_true": 0.012600488029420376
+   },
+   {
+    "barcode": "TCGA-53-7624-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5528979301452637,
+    "p_true": 0.36084920167922974
+   },
+   {
+    "barcode": "TCGA-55-6968-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6082165837287903,
+    "p_true": 0.37717920541763306
+   },
+   {
+    "barcode": "TCGA-55-7570-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5489254593849182,
+    "p_true": 0.429455429315567
+   },
+   {
+    "barcode": "TCGA-55-7724-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.989043116569519,
+    "p_true": 0.009425484575331211
+   },
+   {
+    "barcode": "TCGA-55-7726-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9471365809440613,
+    "p_true": 0.03035571612417698
+   },
+   {
+    "barcode": "TCGA-55-8204-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9969953298568726,
+    "p_true": 0.0017800985369831324
+   },
+   {
+    "barcode": "TCGA-55-8614-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9430632591247559,
+    "p_true": 0.05091061443090439
+   },
+   {
+    "barcode": "TCGA-56-8623-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.968848705291748,
+    "p_true": 0.026870300993323326
+   },
+   {
+    "barcode": "TCGA-60-2706-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8866165280342102,
+    "p_true": 0.09833443909883499
+   },
+   {
+    "barcode": "TCGA-60-2714-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9427197575569153,
+    "p_true": 0.05416948348283768
+   },
+   {
+    "barcode": "TCGA-63-6202-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9474275708198547,
+    "p_true": 0.051806677132844925
+   },
+   {
+    "barcode": "TCGA-63-A5MN-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6491364240646362,
+    "p_true": 0.3477546274662018
+   },
+   {
+    "barcode": "TCGA-66-2754-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.614189863204956,
+    "p_true": 0.36757856607437134
+   },
+   {
+    "barcode": "TCGA-66-2756-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.860560953617096,
+    "p_true": 0.1268349289894104
+   },
+   {
+    "barcode": "TCGA-75-6214-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9826462268829346,
+    "p_true": 0.015389836393296719
+   },
+   {
+    "barcode": "TCGA-77-8007-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9987545013427734,
+    "p_true": 0.0009672512533143163
+   },
+   {
+    "barcode": "TCGA-85-8584-01A",
+    "diagnosis": "Papillary squamous cell carcinoma",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9620166420936584,
+    "p_true": 0.035759054124355316
+   },
+   {
+    "barcode": "TCGA-85-A50M-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6274176239967346,
+    "p_true": 0.366801381111145
+   },
+   {
+    "barcode": "TCGA-85-A510-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7848116755485535,
+    "p_true": 0.20795731246471405
+   },
+   {
+    "barcode": "TCGA-85-A513-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9736586809158325,
+    "p_true": 0.024579081684350967
+   },
+   {
+    "barcode": "TCGA-91-6847-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "BRCA",
+    "p_pred": 0.6638472676277161,
+    "p_true": 0.20784784853458405
+   },
+   {
+    "barcode": "TCGA-91-6848-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8612211346626282,
+    "p_true": 0.11164557188749313
+   },
+   {
+    "barcode": "TCGA-91-8499-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9869661331176758,
+    "p_true": 0.008738590404391289
+   },
+   {
+    "barcode": "TCGA-95-7944-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5145026445388794,
+    "p_true": 0.46884772181510925
+   },
+   {
+    "barcode": "TCGA-98-A53C-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5610525608062744,
+    "p_true": 0.4130796492099762
+   },
+   {
+    "barcode": "TCGA-98-A53H-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6845811605453491,
+    "p_true": 0.29287189245224
+   },
+   {
+    "barcode": "TCGA-A2-A4S1-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "GBM",
+    "p_pred": 0.35031846165657043,
+    "p_true": 0.33427175879478455
+   },
+   {
+    "barcode": "TCGA-AC-A2QH-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "GBM",
+    "p_pred": 0.770916759967804,
+    "p_true": 0.18080665171146393
+   },
+   {
+    "barcode": "TCGA-DU-A76L-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.531692385673523,
+    "p_true": 0.4614519476890564
+   },
+   {
+    "barcode": "TCGA-E1-A7YL-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8042808771133423,
+    "p_true": 0.19194594025611877
+   },
+   {
+    "barcode": "TCGA-E9-A5FL-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "LUSC",
+    "p_pred": 0.751325249671936,
+    "p_true": 0.23829802870750427
+   },
+   {
+    "barcode": "TCGA-HT-7882-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9418771266937256,
+    "p_true": 0.032864928245544434
+   },
+   {
+    "barcode": "TCGA-HT-A61C-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9421373009681702,
+    "p_true": 0.05219723656773567
+   },
+   {
+    "barcode": "TCGA-NC-A5HJ-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6506534218788147,
+    "p_true": 0.3479701578617096
+   },
+   {
+    "barcode": "TCGA-O2-A52Q-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.781929075717926,
+    "p_true": 0.20416198670864105
+   },
+   {
+    "barcode": "TCGA-P5-A5F6-01A",
+    "diagnosis": "Oligodendroglioma, NOS",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "BRCA",
+    "p_pred": 0.3855522572994232,
+    "p_true": 0.33032333850860596
+   }
+  ],
+  "mlp": [
+   {
+    "barcode": "TCGA-05-4245-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "GBM",
+    "p_pred": 0.8454349398612976,
+    "p_true": 0.058851579060501535
+   },
+   {
+    "barcode": "TCGA-06-0129-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9529137372970581,
+    "p_true": 0.04708629281667527
+   },
+   {
+    "barcode": "TCGA-06-5859-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.6452791929244995,
+    "p_true": 0.35472079515457156
+   },
+   {
+    "barcode": "TCGA-15-1444-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.95460284948349,
+    "p_true": 0.04539706623181701
+   },
+   {
+    "barcode": "TCGA-19-5960-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8763057827949524,
+    "p_true": 0.12369388989172876
+   },
+   {
+    "barcode": "TCGA-22-1005-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8336295068264008,
+    "p_true": 0.16612659445509054
+   },
+   {
+    "barcode": "TCGA-22-1017-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9967064261436462,
+    "p_true": 0.0032935541557890247
+   },
+   {
+    "barcode": "TCGA-22-4594-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9633777976036072,
+    "p_true": 0.036621053516864774
+   },
+   {
+    "barcode": "TCGA-22-4596-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9987471461296081,
+    "p_true": 0.0012528616996860364
+   },
+   {
+    "barcode": "TCGA-26-1442-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.9992372274398804,
+    "p_true": 0.0007625219580489784
+   },
+   {
+    "barcode": "TCGA-28-2510-01A",
+    "diagnosis": NaN,
+    "sex": "female",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.7321025371551514,
+    "p_true": 0.26789693236351014
+   },
+   {
+    "barcode": "TCGA-28-5207-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8339534640312195,
+    "p_true": 0.16604651249945163
+   },
+   {
+    "barcode": "TCGA-28-5218-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "BRCA",
+    "p_pred": 0.41871376782655717,
+    "p_true": 0.3125766173005104
+   },
+   {
+    "barcode": "TCGA-32-1970-01A",
+    "diagnosis": "Glioblastoma",
+    "sex": "male",
+    "true": "GBM",
+    "pred": "LGG",
+    "p_pred": 0.8115946173667907,
+    "p_true": 0.18840539008378981
+   },
+   {
+    "barcode": "TCGA-33-6737-01A",
+    "diagnosis": "Hairy cell leukemia",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9339347839355469,
+    "p_true": 0.06606496702879668
+   },
+   {
+    "barcode": "TCGA-33-AASB-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7157721519470215,
+    "p_true": 0.28422730352613146
+   },
+   {
+    "barcode": "TCGA-35-4123-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5974197763949632,
+    "p_true": 0.40257305642589924
+   },
+   {
+    "barcode": "TCGA-35-5375-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.8809039950370788,
+    "p_true": 0.11909043070627376
+   },
+   {
+    "barcode": "TCGA-37-4129-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LGG",
+    "p_pred": 0.6804725795984268,
+    "p_true": 3.5888382040245466e-11
+   },
+   {
+    "barcode": "TCGA-37-5819-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6758257746696472,
+    "p_true": 0.3241726850392297
+   },
+   {
+    "barcode": "TCGA-38-4630-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7687517076730728,
+    "p_true": 0.22998689794912935
+   },
+   {
+    "barcode": "TCGA-39-5011-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9935561418533325,
+    "p_true": 0.006443863570893882
+   },
+   {
+    "barcode": "TCGA-39-5034-01A",
+    "diagnosis": "Not Reported",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9967224478721619,
+    "p_true": 0.0032775796920924806
+   },
+   {
+    "barcode": "TCGA-43-2576-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.998667323589325,
+    "p_true": 0.0013280110328196316
+   },
+   {
+    "barcode": "TCGA-43-2581-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9981839656829834,
+    "p_true": 0.0018160416031605564
+   },
+   {
+    "barcode": "TCGA-43-5668-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9281875371932984,
+    "p_true": 0.07171851294115186
+   },
+   {
+    "barcode": "TCGA-44-5643-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9999980688095093,
+    "p_true": 1.9270804036013166e-06
+   },
+   {
+    "barcode": "TCGA-44-7660-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7158574759960175,
+    "p_true": 0.2841146096587181
+   },
+   {
+    "barcode": "TCGA-46-3769-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.5757815040647983,
+    "p_true": 0.4223327485844493
+   },
+   {
+    "barcode": "TCGA-49-4506-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6439676970243454,
+    "p_true": 0.35603230968117716
+   },
+   {
+    "barcode": "TCGA-50-5931-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9968348145484924,
+    "p_true": 0.0025526207780785628
+   },
+   {
+    "barcode": "TCGA-50-6590-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9398256421089173,
+    "p_true": 0.03419316423824057
+   },
+   {
+    "barcode": "TCGA-52-7812-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9971402645111084,
+    "p_true": 0.0028597203909157543
+   },
+   {
+    "barcode": "TCGA-53-7624-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9634203433990478,
+    "p_true": 0.02315602447197307
+   },
+   {
+    "barcode": "TCGA-55-7570-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.693336796760559,
+    "p_true": 0.30665921084582803
+   },
+   {
+    "barcode": "TCGA-55-7724-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.864975881576538,
+    "p_true": 0.13502375858224697
+   },
+   {
+    "barcode": "TCGA-55-7726-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.6008811846375466,
+    "p_true": 0.39047699037528216
+   },
+   {
+    "barcode": "TCGA-55-8204-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9818643093109131,
+    "p_true": 0.018135154909825247
+   },
+   {
+    "barcode": "TCGA-55-8614-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "male",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9994520306587219,
+    "p_true": 0.0005479703746004815
+   },
+   {
+    "barcode": "TCGA-56-8623-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9995150923728943,
+    "p_true": 0.00048459625941177364
+   },
+   {
+    "barcode": "TCGA-60-2714-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.7079340524971485,
+    "p_true": 0.2920659437775612
+   },
+   {
+    "barcode": "TCGA-63-6202-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8516471028327942,
+    "p_true": 0.14835278149694203
+   },
+   {
+    "barcode": "TCGA-63-A5MN-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9072503447532654,
+    "p_true": 0.09274545842781663
+   },
+   {
+    "barcode": "TCGA-66-2754-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9213321566581726,
+    "p_true": 0.07866785335936584
+   },
+   {
+    "barcode": "TCGA-66-2756-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.836181253194809,
+    "p_true": 0.16381671843118967
+   },
+   {
+    "barcode": "TCGA-75-6214-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.5594711810350418,
+    "p_true": 0.44052842930832414
+   },
+   {
+    "barcode": "TCGA-77-8007-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9994762301445007,
+    "p_true": 0.0005237703715465613
+   },
+   {
+    "barcode": "TCGA-78-8648-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.7397969782352447,
+    "p_true": 0.2601358683779836
+   },
+   {
+    "barcode": "TCGA-85-8584-01A",
+    "diagnosis": "Papillary squamous cell carcinoma",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9911689519882202,
+    "p_true": 0.008829883800353855
+   },
+   {
+    "barcode": "TCGA-85-A50M-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.6639573395252227,
+    "p_true": 0.3360423058271408
+   },
+   {
+    "barcode": "TCGA-85-A513-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9000255823135376,
+    "p_true": 0.0999742843909189
+   },
+   {
+    "barcode": "TCGA-91-8499-01A",
+    "diagnosis": "Adenocarcinoma, NOS",
+    "sex": "female",
+    "true": "LUAD",
+    "pred": "LUSC",
+    "p_pred": 0.9884269833564758,
+    "p_true": 0.011559490580111742
+   },
+   {
+    "barcode": "TCGA-AC-A2QH-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "GBM",
+    "p_pred": 0.9999972105026245,
+    "p_true": 2.8731181389400818e-08
+   },
+   {
+    "barcode": "TCGA-AR-A5QQ-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "LUSC",
+    "p_pred": 0.8691860020160675,
+    "p_true": 0.1307588089024648
+   },
+   {
+    "barcode": "TCGA-DU-6402-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9136886715888977,
+    "p_true": 0.08628730922937393
+   },
+   {
+    "barcode": "TCGA-DU-A76L-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.7040237188339233,
+    "p_true": 0.2959675818681717
+   },
+   {
+    "barcode": "TCGA-E1-A7YD-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9687659025192261,
+    "p_true": 0.031232485885266215
+   },
+   {
+    "barcode": "TCGA-E1-A7YL-01A",
+    "diagnosis": "Not Reported",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9970818519592285,
+    "p_true": 0.0029181345437251593
+   },
+   {
+    "barcode": "TCGA-E9-A5FL-01A",
+    "diagnosis": "Metaplastic carcinoma, NOS",
+    "sex": "female",
+    "true": "BRCA",
+    "pred": "LUSC",
+    "p_pred": 0.9985811233520507,
+    "p_true": 0.0013902099335041385
+   },
+   {
+    "barcode": "TCGA-FG-6692-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8568707823753356,
+    "p_true": 0.1431275812909007
+   },
+   {
+    "barcode": "TCGA-FG-A4MU-01B",
+    "diagnosis": "Mixed glioma",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8301892876625061,
+    "p_true": 0.16979932878166437
+   },
+   {
+    "barcode": "TCGA-FG-A6J3-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "female",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.5398560613393784,
+    "p_true": 0.4601434215903282
+   },
+   {
+    "barcode": "TCGA-FG-A70Z-01A",
+    "diagnosis": "Mixed glioma",
+    "sex": "female",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.6139379858970642,
+    "p_true": 0.3860602527856827
+   },
+   {
+    "barcode": "TCGA-HT-7882-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8977305054664612,
+    "p_true": 0.10213942350819707
+   },
+   {
+    "barcode": "TCGA-HT-8011-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.9553632020950318,
+    "p_true": 0.04463485702872276
+   },
+   {
+    "barcode": "TCGA-HT-A5RA-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "female",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.624237947165966,
+    "p_true": 0.37575656473636626
+   },
+   {
+    "barcode": "TCGA-HT-A61C-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8507410168647767,
+    "p_true": 0.1492589758709073
+   },
+   {
+    "barcode": "TCGA-NC-A5HJ-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "male",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.8557713687419891,
+    "p_true": 0.144227996468544
+   },
+   {
+    "barcode": "TCGA-O2-A52Q-01A",
+    "diagnosis": "Squamous cell carcinoma, NOS",
+    "sex": "female",
+    "true": "LUSC",
+    "pred": "LUAD",
+    "p_pred": 0.9429462790489197,
+    "p_true": 0.0570193000137806
+   },
+   {
+    "barcode": "TCGA-P5-A5EU-01A",
+    "diagnosis": "Astrocytoma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.7274288713932038,
+    "p_true": 0.27256404608488083
+   },
+   {
+    "barcode": "TCGA-P5-A5F6-01A",
+    "diagnosis": "Oligodendroglioma, NOS",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.7646872997283936,
+    "p_true": 0.21203480893746018
+   },
+   {
+    "barcode": "TCGA-TM-A84J-01A",
+    "diagnosis": "Oligodendroglioma, anaplastic",
+    "sex": "male",
+    "true": "LGG",
+    "pred": "GBM",
+    "p_pred": 0.8028259932994842,
+    "p_true": 0.19717200919985772
+   }
+  ]
+ }
+}

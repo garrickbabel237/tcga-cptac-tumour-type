@@ -1,0 +1,86 @@
+{
+ "tcga_files": 3873,
+ "tcga_participants": 3420,
+ "tcga_by_sample_type": {
+  "Primary Tumor": 3551,
+  "Solid Tissue Normal": 280,
+  "Recurrent Tumor": 34,
+  "Metastatic": 8
+ },
+ "tcga_primary_files": 3551,
+ "tcga_primary_participants": 3410,
+ "tcga_extra_aliquots": 141,
+ "analysed": 3410,
+ "analysed_by_class": {
+  "BRCA": 1095,
+  "GBM": 284,
+  "LGG": 516,
+  "LUAD": 517,
+  "LUSC": 501,
+  "PRAD": 497
+ },
+ "cptac_files": 3308,
+ "cptac_by_sample_type": {
+  "Primary Tumor": 2346,
+  "Solid Tissue Normal": 761,
+  "Primary Blood Derived Cancer - Bone Marrow": 101,
+  "Primary Blood Derived Cancer - Peripheral Blood": 51,
+  "Recurrent Tumor": 21,
+  "Metastatic": 11
+ },
+ "cptac_primary_files": 2346,
+ "cptac_primary_participants": 1962,
+ "cptac_selected": 1962,
+ "cptac_label_counts": {
+  "out_of_scope": 1292,
+  "LUAD": 228,
+  "GBM": 193,
+  "BRCA": 132,
+  "LUSC": 109,
+  "excluded": 8
+ },
+ "cptac_out_of_scope_sites": {
+  "Kidney": 261,
+  "Uterus, NOS": 240,
+  "Skin": 162,
+  "Pancreas": 161,
+  "Stomach": 151,
+  "Colon": 105,
+  "Ovary": 71,
+  "Larynx": 49,
+  "Other and unspecified female genital organs": 21,
+  "Other and unspecified parts of tongue": 21,
+  "Floor of mouth": 18,
+  "Retroperitoneum and peritoneum": 9,
+  "Other and ill-defined sites in lip, oral cavity and pharynx": 5,
+  "Oropharynx": 4,
+  "Lip": 4,
+  "Gum": 3,
+  "Other and unspecified parts of mouth": 2,
+  "Other and ill-defined sites": 2,
+  "Rectum": 1,
+  "Tonsil": 1,
+  "Base of tongue": 1
+ },
+ "sex_tcga": {
+  "female": {
+   "TCGA-BRCA": 1083,
+   "TCGA-GBM": 103,
+   "TCGA-LGG": 228,
+   "TCGA-LUAD": 277,
+   "TCGA-LUSC": 141,
+   "TCGA-PRAD": 0
+  },
+  "male": {
+   "TCGA-BRCA": 12,
+   "TCGA-GBM": 181,
+   "TCGA-LGG": 288,
+   "TCGA-LUAD": 240,
+   "TCGA-LUSC": 360,
+   "TCGA-PRAD": 497
+  }
+ },
+ "sex_concordance": 0.997071129707113,
+ "sex_recorded_n": 2390,
+ "sex_discordant": 7
+}
